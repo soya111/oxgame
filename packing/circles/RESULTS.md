@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-11-28 15:10 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-11-28 18:10 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2982)
+## Better than the published record (2984)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2454,9 +2454,11 @@ no floating point; see the README). Gains below
 | square (`csq`) | 556 | 0.022280531050 | 0.022275811618 | 4.719e-06 |
 | square (`csq`) | 564 | 0.022160841553 | 0.022160222409 | 6.191e-07 |
 | square (`csq`) | 565 | 0.022146852318 | 0.022146137979 | 7.143e-07 |
+| square (`csq`) | 568 | 0.022127618881 | 0.022122397808 | 5.221e-06 |
 | square (`csq`) | 573 | 0.021999809808 | 0.021999395038 | 4.148e-07 |
 | square (`csq`) | 574 | 0.021996281193 | 0.021970710137 | 2.557e-05 |
 | square (`csq`) | 575 | 0.021960227631 | 0.021957301920 | 2.926e-06 |
+| square (`csq`) | 589 | 0.021636234813 | 0.021634332368 | 1.902e-06 |
 | square (`csq`) | 591 | 0.021597018098 | 0.021593244986 | 3.773e-06 |
 | square (`csq`) | 597 | 0.021516779695 | 0.021510010634 | 6.769e-06 |
 | square (`csq`) | 602 | 0.021449924408 | 0.021446469001 | 3.455e-06 |
@@ -2992,7 +2994,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 200 | 0.063775960722 | 0.063775074264 | 8.865e-07 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (740)
+## Matched or passed by a later update of the record table (739)
 
 Kept in `circles/best/`, not counted above.
 
@@ -3399,7 +3401,6 @@ Kept in `circles/best/`, not counted above.
 | square (`csq`) | 507 | 0.023273025127 | 0.023273743511 | -7.184e-07 |
 | square (`csq`) | 537 | 0.022759383088 | 0.022759403591 | -2.050e-08 |
 | square (`csq`) | 546 | 0.022462419449 | 0.022463760089 | -1.341e-06 |
-| square (`csq`) | 568 | 0.022121284884 | 0.022122397808 | -1.113e-06 |
 | square (`csq`) | 606 | 0.021403317005 | 0.021404004169 | -6.872e-07 |
 | square (`csq`) | 625 | 0.021053665059 | 0.021053810432 | -1.454e-07 |
 | square (`csq`) | 626 | 0.021041460681 | 0.021041706635 | -2.460e-07 |
