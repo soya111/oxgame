@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-11-28 18:10 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-11-28 21:11 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2984)
+## Better than the published record (2987)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2493,8 +2493,10 @@ no floating point; see the README). Gains below
 | square (`csq`) | 902 | 0.017556426911 | 0.017553591574 | 2.835e-06 |
 | square (`csq`) | 904 | 0.017541776820 | 0.017540941417 | 8.354e-07 |
 | square (`csq`) | 909 | 0.017490406478 | 0.017479212434 | 1.119e-05 |
+| square (`csq`) | 910 | 0.017466008586 | 0.017452810319 | 1.320e-05 |
 | square (`csq`) | 911 | 0.017466029646 | 0.017465187569 | 8.421e-07 |
 | square (`csq`) | 912 | 0.017451853080 | 0.017450971060 | 8.820e-07 |
+| square (`csq`) | 913 | 0.017452212633 | 0.017451900045 | 3.126e-07 |
 | square (`csq`) | 916 | 0.017452737916 | 0.017451973655 | 7.643e-07 |
 | square (`csq`) | 917 | 0.017464199526 | 0.017450100845 | 1.410e-05 |
 | square (`csq`) | 943 | 0.017143771656 | 0.017131793410 | 1.198e-05 |
@@ -2505,6 +2507,7 @@ no floating point; see the README). Gains below
 | square (`csq`) | 970 | 0.016969400344 | 0.016969081024 | 3.193e-07 |
 | square (`csq`) | 974 | 0.016947286386 | 0.016946125487 | 1.161e-06 |
 | square (`csq`) | 987 | 0.016811769310 | 0.016736947097 | 7.482e-05 |
+| square (`csq`) | 988 | 0.016794434943 | 0.016727047602 | 6.739e-05 |
 | square (`csq`) | 989 | 0.016794358229 | 0.016727663538 | 6.669e-05 |
 | square (`csq`) | 993 | 0.016772868979 | 0.016722267374 | 5.060e-05 |
 | square (`csq`) | 1020 | 0.016539211655 | 0.016534210180 | 5.001e-06 |
