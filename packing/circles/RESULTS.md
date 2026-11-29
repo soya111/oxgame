@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-11-28 21:11 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-11-29 00:11 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2987)
+## Better than the published record (2992)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2481,6 +2481,8 @@ no floating point; see the README). Gains below
 | square (`csq`) | 762 | 0.019171989776 | 0.019171452171 | 5.376e-07 |
 | square (`csq`) | 786 | 0.018754411661 | 0.018754070447 | 3.412e-07 |
 | square (`csq`) | 787 | 0.018762597513 | 0.018750823058 | 1.177e-05 |
+| square (`csq`) | 789 | 0.018750301354 | 0.018750150417 | 1.509e-07 |
+| square (`csq`) | 833 | 0.018272659668 | 0.018271210647 | 1.449e-06 |
 | square (`csq`) | 842 | 0.018155697238 | 0.018150138836 | 5.558e-06 |
 | square (`csq`) | 843 | 0.018146300110 | 0.018140490068 | 5.810e-06 |
 | square (`csq`) | 861 | 0.018022759554 | 0.018022227517 | 5.320e-07 |
@@ -2492,6 +2494,7 @@ no floating point; see the README). Gains below
 | square (`csq`) | 899 | 0.017569878315 | 0.017567570019 | 2.308e-06 |
 | square (`csq`) | 902 | 0.017556426911 | 0.017553591574 | 2.835e-06 |
 | square (`csq`) | 904 | 0.017541776820 | 0.017540941417 | 8.354e-07 |
+| square (`csq`) | 908 | 0.017540635861 | 0.017537333415 | 3.302e-06 |
 | square (`csq`) | 909 | 0.017490406478 | 0.017479212434 | 1.119e-05 |
 | square (`csq`) | 910 | 0.017466008586 | 0.017452810319 | 1.320e-05 |
 | square (`csq`) | 911 | 0.017466029646 | 0.017465187569 | 8.421e-07 |
@@ -2499,6 +2502,8 @@ no floating point; see the README). Gains below
 | square (`csq`) | 913 | 0.017452212633 | 0.017451900045 | 3.126e-07 |
 | square (`csq`) | 916 | 0.017452737916 | 0.017451973655 | 7.643e-07 |
 | square (`csq`) | 917 | 0.017464199526 | 0.017450100845 | 1.410e-05 |
+| square (`csq`) | 925 | 0.017375891334 | 0.017343225553 | 3.267e-05 |
+| square (`csq`) | 927 | 0.017345225076 | 0.017343392313 | 1.833e-06 |
 | square (`csq`) | 943 | 0.017143771656 | 0.017131793410 | 1.198e-05 |
 | square (`csq`) | 946 | 0.017115012728 | 0.017110455084 | 4.558e-06 |
 | square (`csq`) | 947 | 0.017132524338 | 0.017104188523 | 2.834e-05 |
@@ -2997,7 +3002,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 200 | 0.063775960722 | 0.063775074264 | 8.865e-07 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (739)
+## Matched or passed by a later update of the record table (737)
 
 Kept in `circles/best/`, not counted above.
 
@@ -3433,7 +3438,6 @@ Kept in `circles/best/`, not counted above.
 | square (`csq`) | 826 | 0.018346689204 | 0.018359043670 | -1.235e-05 |
 | square (`csq`) | 827 | 0.018345358324 | 0.018347997443 | -2.639e-06 |
 | square (`csq`) | 828 | 0.018321856538 | 0.018338713795 | -1.686e-05 |
-| square (`csq`) | 833 | 0.018270712406 | 0.018271210647 | -4.982e-07 |
 | square (`csq`) | 836 | 0.018252312681 | 0.018259303694 | -6.991e-06 |
 | square (`csq`) | 845 | 0.018135131676 | 0.018136024841 | -8.932e-07 |
 | square (`csq`) | 852 | 0.018074618862 | 0.018074744468 | -1.256e-07 |
@@ -3443,7 +3447,6 @@ Kept in `circles/best/`, not counted above.
 | square (`csq`) | 876 | 0.017869813226 | 0.017872821591 | -3.008e-06 |
 | square (`csq`) | 885 | 0.017723326234 | 0.017728379057 | -5.053e-06 |
 | square (`csq`) | 906 | 0.017540886486 | 0.017542516810 | -1.630e-06 |
-| square (`csq`) | 908 | 0.017530115734 | 0.017537333415 | -7.218e-06 |
 | square (`csq`) | 929 | 0.017325231928 | 0.017325455321 | -2.234e-07 |
 | square (`csq`) | 935 | 0.017257684898 | 0.017286165273 | -2.848e-05 |
 | square (`csq`) | 936 | 0.017259284888 | 0.017283202469 | -2.392e-05 |
