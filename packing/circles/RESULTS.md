@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-11-29 15:13 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-11-29 18:14 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2998)
+## Better than the published record (3000)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2074,6 +2074,7 @@ no floating point; see the README). Gains below
 | half disk (`csc`) | 195 | 0.046476517269 | 0.046465086193 | 1.143e-05 |
 | half disk (`csc`) | 197 | 0.046242728790 | 0.046242546254 | 1.825e-07 |
 | half disk (`csc`) | 198 | 0.046116031925 | 0.046111764901 | 4.267e-06 |
+| half disk (`csc`) | 201 | 0.045818239362 | 0.045812669537 | 5.570e-06 |
 | half disk (`csc`) | 202 | 0.045722546591 | 0.045706988397 | 1.556e-05 |
 | half disk (`csc`) | 204 | 0.045510218153 | 0.045507844992 | 2.373e-06 |
 | half disk (`csc`) | 205 | 0.045429165950 | 0.045415032203 | 1.413e-05 |
@@ -2800,6 +2801,7 @@ no floating point; see the README). Gains below
 | 6-gon (`chx`) | 180 | 0.062565495941 | 0.062564759653 | 7.363e-07 |
 | 6-gon (`chx`) | 189 | 0.061349763178 | 0.061342791031 | 6.972e-06 |
 | 6-gon (`chx`) | 193 | 0.060463337087 | 0.060462014264 | 1.323e-06 |
+| 6-gon (`chx`) | 194 | 0.060382927757 | 0.060380425277 | 2.502e-06 |
 | 6-gon (`chx`) | 205 | 0.058879564742 | 0.058872252853 | 7.312e-06 |
 | 6-gon (`chx`) | 206 | 0.058833619744 | 0.058831273819 | 2.346e-06 |
 | 6-gon (`chx`) | 209 | 0.058483727990 | 0.058476443709 | 7.284e-06 |
@@ -3008,7 +3010,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 200 | 0.063775960722 | 0.063775074264 | 8.865e-07 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (736)
+## Matched or passed by a later update of the record table (735)
 
 Kept in `circles/best/`, not counted above.
 
@@ -3076,7 +3078,6 @@ Kept in `circles/best/`, not counted above.
 | half disk (`csc`) | 196 | 0.046361973997 | 0.046362600032 | -6.260e-07 |
 | half disk (`csc`) | 199 | 0.046025481722 | 0.046027249151 | -1.767e-06 |
 | half disk (`csc`) | 200 | 0.045930168962 | 0.045932141143 | -1.972e-06 |
-| half disk (`csc`) | 201 | 0.045812667594 | 0.045812669537 | -1.943e-09 |
 | half disk (`csc`) | 203 | 0.045611193838 | 0.045611996632 | -8.028e-07 |
 | half disk (`csc`) | 206 | 0.045317853087 | 0.045317894068 | -4.098e-08 |
 | half disk (`csc`) | 207 | 0.045160064425 | 0.045164005454 | -3.941e-06 |
