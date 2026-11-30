@@ -1,11 +1,11 @@
 # Spheres in a ball or cube: results
 
-Updated 2026-11-29 21:14 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
+Updated 2026-11-30 00:15 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
 Every packing listed is proven valid by `tools/sphere_results.py` (exact rational arithmetic).
 Gains below 1e-07 are not counted. *polish*: local optimization of the published packing only;
 *search*: an arrangement found by the search.
 
-## ssp (12)
+## ssp (13)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 128 | 0.164810000118 | 0.164797177360 | 1.282e-05 | search |
 | 157 | 0.154339868249 | 0.154338501545 | 1.367e-06 | search |
 | 195 | 0.143782220248 | 0.143781006891 | 1.213e-06 | search |
+| 244 | 0.133989241215 | 0.133988933998 | 3.072e-07 | search |
 | 360 | 0.118299836907 | 0.118285197830 | 1.464e-05 | search |
 | 361 | 0.118164495718 | 0.118159920816 | 4.575e-06 | polish |
 | 390 | 0.115132498631 | 0.115129577836 | 2.921e-06 | search |
