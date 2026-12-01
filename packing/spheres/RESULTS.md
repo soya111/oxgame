@@ -1,6 +1,6 @@
 # Spheres in a ball or cube: results
 
-Updated 2026-12-01 07:49 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
+Updated 2026-12-01 10:50 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
 Every packing listed is proven valid by `tools/sphere_results.py` (exact rational arithmetic).
 Gains below 1e-07 are not counted. *polish*: local optimization of the published packing only;
 *search*: an arrangement found by the search.
@@ -240,14 +240,10 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 952 | 0.054123043237 | 0.054218000746 | -9.496e-05 | search |
 | 954 | 0.054094486226 | 0.054188568818 | -9.408e-05 | search |
 
-## hsp4 (31)
+## hsp4 (25)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
-| 30 | 0.315996223408 | 0.315990168743 | 6.055e-06 | search |
-| 35 | 0.306285512480 | 0.306285269828 | 2.427e-07 | search |
-| 42 | 0.293369217470 | 0.293368844389 | 3.731e-07 | search |
-| 54 | 0.276798695685 | 0.276798004181 | 6.915e-07 | search |
 | 66 | 0.265002277004 | 0.264976590664 | 2.569e-05 | search |
 | 75 | 0.258093089169 | 0.258088554129 | 4.535e-06 | search |
 | 77 | 0.257465003389 | 0.257434674091 | 3.033e-05 | search |
@@ -262,11 +258,9 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 99 | 0.243292171144 | 0.243259925841 | 3.225e-05 | search |
 | 111 | 0.237401915624 | 0.237399948661 | 1.967e-06 | search |
 | 117 | 0.236149446562 | 0.236117238182 | 3.221e-05 | search |
-| 119 | 0.236069212399 | 0.236068696209 | 5.162e-07 | search |
+| 119 | 0.236069212399 | 0.236068890489 | 3.219e-07 | search |
 | 148 | 0.221829236459 | 0.221821661316 | 7.575e-06 | search |
-| 154 | 0.220686981672 | 0.220677333531 | 9.648e-06 | search |
 | 156 | 0.220313891247 | 0.220313783392 | 1.079e-07 | polish |
-| 170 | 0.215650792468 | 0.215602839907 | 4.795e-05 | search |
 | 182 | 0.211919600954 | 0.211891520908 | 2.808e-05 | search |
 | 196 | 0.207964153796 | 0.207781688986 | 1.825e-04 | search |
 | 197 | 0.207940823872 | 0.207936349360 | 4.475e-06 | search |
@@ -280,6 +274,10 @@ Matched or passed by a later update of the record table (kept in `spheres/best/h
 
 | N | r (this search) | r (record) | difference | kind |
 |---|---|---|---|---|
+| 30 | 0.315996223408 | 0.315996223410 | -2.031e-12 | search |
+| 35 | 0.306285512480 | 0.306285524497 | -1.202e-08 | search |
+| 42 | 0.293369217470 | 0.293369217477 | -7.177e-12 | search |
+| 54 | 0.276798695685 | 0.276798695687 | -2.347e-12 | search |
 | 62 | 0.268832988732 | 0.268833478115 | -4.894e-07 | search |
 | 64 | 0.266801850492 | 0.266802958304 | -1.108e-06 | search |
 | 65 | 0.265312352802 | 0.265313011311 | -6.585e-07 | search |
@@ -291,7 +289,7 @@ Matched or passed by a later update of the record table (kept in `spheres/best/h
 | 73 | 0.259381306414 | 0.259382997415 | -1.691e-06 | search |
 | 74 | 0.258526020796 | 0.258529765979 | -3.745e-06 | search |
 | 89 | 0.248002171477 | 0.248003803002 | -1.632e-06 | search |
-| 94 | 0.245942532191 | 0.245943897359 | -1.365e-06 | search |
+| 94 | 0.245942532191 | 0.245944061033 | -1.529e-06 | search |
 | 101 | 0.242335749360 | 0.242337342915 | -1.594e-06 | search |
 | 107 | 0.239124238155 | 0.239124616534 | -3.784e-07 | search |
 | 112 | 0.237181679503 | 0.237187134999 | -5.455e-06 | search |
@@ -301,7 +299,9 @@ Matched or passed by a later update of the record table (kept in `spheres/best/h
 | 135 | 0.226925487530 | 0.226928707482 | -3.220e-06 | search |
 | 136 | 0.226211821597 | 0.226242161344 | -3.034e-05 | search |
 | 139 | 0.224953500000 | 0.224955726432 | -2.226e-06 | search |
+| 154 | 0.220686981672 | 0.220708726052 | -2.174e-05 | search |
 | 169 | 0.215799693271 | 0.215823292863 | -2.360e-05 | search |
+| 170 | 0.215650792468 | 0.215672640660 | -2.185e-05 | search |
 | 214 | 0.203886030422 | 0.203886710054 | -6.796e-07 | search |
 | 247 | 0.197015078649 | 0.197045157546 | -3.008e-05 | search |
 | 263 | 0.194376833734 | 0.194423501984 | -4.667e-05 | search |
