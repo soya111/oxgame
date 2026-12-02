@@ -1,6 +1,6 @@
 # Spheres in a ball or cube: results
 
-Updated 2026-12-02 00:39 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
+Updated 2026-12-02 10:50 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
 Every packing listed is proven valid by `tools/sphere_results.py` (exact rational arithmetic).
 Gains below 1e-07 are not counted. *polish*: local optimization of the published packing only;
 *search*: an arrangement found by the search.
@@ -308,33 +308,43 @@ Matched or passed by a later update of the record table (kept in `spheres/best/h
 | 263 | 0.194376833734 | 0.194423501984 | -4.667e-05 | search |
 | 288 | 0.189760112635 | 0.189856023498 | -9.591e-05 | search |
 
-## hsp5 (8)
+## hsp5 (3)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
-| 45 | 0.327087495087 | 0.327087178530 | 3.166e-07 | search |
 | 49 | 0.322910960429 | 0.322910642558 | 3.179e-07 | search |
-| 53 | 0.319257544577 | 0.319248966799 | 8.578e-06 | search |
-| 56 | 0.315627104278 | 0.315626705991 | 3.983e-07 | search |
-| 59 | 0.313873300780 | 0.313862254708 | 1.105e-05 | search |
-| 60 | 0.312463957636 | 0.312436045512 | 2.791e-05 | search |
-| 62 | 0.310013198023 | 0.310010194385 | 3.004e-06 | search |
-| 63 | 0.309282252093 | 0.309268262711 | 1.399e-05 | search |
+| 59 | 0.313873300780 | 0.313866934342 | 6.366e-06 | search |
+| 63 | 0.309282252093 | 0.309271196425 | 1.106e-05 | search |
 
-## hsp6 (12)
+Matched or passed by a later update of the record table (kept in `spheres/best/hsp5/`, not counted):
+
+| N | r (this search) | r (record) | difference | kind |
+|---|---|---|---|---|
+| 45 | 0.327087495087 | 0.327087495090 | -2.817e-12 | search |
+| 53 | 0.319257544577 | 0.319257544579 | -2.142e-12 | search |
+| 56 | 0.315627104278 | 0.315627129307 | -2.503e-08 | search |
+| 60 | 0.312463957636 | 0.312463957824 | -1.875e-10 | search |
+| 62 | 0.310013198023 | 0.310013198085 | -6.228e-11 | search |
+
+## hsp6 (0)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
-| 16 | 0.391649418580 | 0.391638462915 | 1.096e-05 | search |
-| 18 | 0.387750010355 | 0.387690929906 | 5.908e-05 | search |
-| 20 | 0.385289927926 | 0.385122550811 | 1.674e-04 | search |
-| 22 | 0.379973876700 | 0.379795897113 | 1.780e-04 | search |
-| 47 | 0.345835631308 | 0.345832635568 | 2.996e-06 | search |
-| 51 | 0.342670192722 | 0.342658894533 | 1.130e-05 | search |
-| 52 | 0.342302068596 | 0.342226488112 | 7.558e-05 | search |
-| 53 | 0.342116277915 | 0.342114480758 | 1.797e-06 | search |
-| 57 | 0.337750317485 | 0.337744471879 | 5.846e-06 | search |
-| 59 | 0.336419423850 | 0.336378938564 | 4.049e-05 | search |
-| 60 | 0.336218175021 | 0.336218074486 | 1.005e-07 | search |
-| 80 | 0.325634125432 | 0.325477474624 | 1.567e-04 | search |
+
+Matched or passed by a later update of the record table (kept in `spheres/best/hsp6/`, not counted):
+
+| N | r (this search) | r (record) | difference | kind |
+|---|---|---|---|---|
+| 16 | 0.391649418580 | 0.391649418582 | -2.300e-12 | search |
+| 18 | 0.387750010355 | 0.387750010358 | -3.091e-12 | search |
+| 20 | 0.385289927926 | 0.385289927929 | -3.338e-12 | search |
+| 22 | 0.379973876700 | 0.379973902442 | -2.574e-08 | search |
+| 47 | 0.345835631308 | 0.345835631310 | -2.356e-12 | search |
+| 51 | 0.342670192722 | 0.342670197647 | -4.925e-09 | search |
+| 52 | 0.342302068596 | 0.342302068599 | -2.722e-12 | search |
+| 53 | 0.342116277915 | 0.342116700940 | -4.230e-07 | search |
+| 57 | 0.337750317485 | 0.337750317632 | -1.471e-10 | search |
+| 59 | 0.336419423850 | 0.336421202031 | -1.778e-06 | search |
+| 60 | 0.336218175021 | 0.336218284811 | -1.098e-07 | search |
+| 80 | 0.325634125432 | 0.325637849289 | -3.724e-06 | search |
 

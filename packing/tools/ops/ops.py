@@ -121,7 +121,7 @@ def refresh():
 def init():
     for d in ("week", "ccamp", "only", "only_base", "camp_seeds"):
         os.makedirs(os.path.join(SP, d), exist_ok=True)
-    write_if_missing(os.path.join(W, "until.txt"), "2026-12-02T00:20\n")
+    write_if_missing(os.path.join(W, "until.txt"), "2027-01-01T00:20\n")
     write_if_missing(os.path.join(W, "trailer.txt"), trailer())
     restored = 0
     for code in CODES:
