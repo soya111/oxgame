@@ -1,6 +1,6 @@
 # Spheres in a ball or cube: results
 
-Updated 2026-12-06 09:27 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
+Updated 2026-12-06 12:28 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
 Every packing listed is proven valid by `tools/sphere_results.py` (exact rational arithmetic).
 Gains below 1e-07 are not counted. *polish*: local optimization of the published packing only;
 *search*: an arrangement found by the search.
@@ -23,7 +23,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 586 | 0.101083389555 | 0.101080252287 | 3.137e-06 | search |
 | 965 | 0.085961827090 | 0.085959637651 | 2.189e-06 | polish |
 
-## scu (169)
+## scu (173)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
@@ -160,6 +160,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 683 | 0.060319133045 | 0.060314960621 | 4.172e-06 | polish |
 | 684 | 0.060271872978 | 0.060227353034 | 4.452e-05 | search |
 | 685 | 0.060271481960 | 0.060258935957 | 1.255e-05 | search |
+| 712 | 0.059920452148 | 0.059850636717 | 6.982e-05 | search |
 | 727 | 0.059348011197 | 0.058821869381 | 5.261e-04 | search |
 | 729 | 0.058827524009 | 0.058821869381 | 5.655e-06 | search |
 | 733 | 0.058943651436 | 0.058821869381 | 1.218e-04 | search |
@@ -172,6 +173,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 792 | 0.057451809219 | 0.057398665958 | 5.314e-05 | search |
 | 795 | 0.057362809568 | 0.057357949583 | 4.860e-06 | search |
 | 801 | 0.057074323241 | 0.057069420228 | 4.903e-06 | search |
+| 802 | 0.057055960443 | 0.057055522020 | 4.384e-07 | search |
 | 803 | 0.057055282081 | 0.057043094102 | 1.219e-05 | search |
 | 804 | 0.057039762485 | 0.057031365161 | 8.397e-06 | search |
 | 805 | 0.057033602207 | 0.057032736253 | 8.660e-07 | polish |
@@ -179,6 +181,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 809 | 0.057007241783 | 0.056995277527 | 1.196e-05 | search |
 | 813 | 0.056960021460 | 0.056959450362 | 5.711e-07 | search |
 | 865 | 0.056401967782 | 0.056157206365 | 2.448e-04 | search |
+| 866 | 0.056253100256 | 0.056168364524 | 8.474e-05 | search |
 | 871 | 0.056051168635 | 0.055949877331 | 1.013e-04 | search |
 | 872 | 0.055835945128 | 0.055800272810 | 3.567e-05 | search |
 | 877 | 0.055746162712 | 0.055688699744 | 5.746e-05 | search |
@@ -194,6 +197,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 948 | 0.054252537003 | 0.054246640331 | 5.897e-06 | search |
 | 949 | 0.054250538605 | 0.054226942700 | 2.360e-05 | search |
 | 955 | 0.054187914312 | 0.054185624424 | 2.290e-06 | search |
+| 959 | 0.054146695373 | 0.054146103237 | 5.921e-07 | search |
 | 964 | 0.054133590374 | 0.054130226857 | 3.364e-06 | search |
 | 975 | 0.054067097953 | 0.054058573263 | 8.525e-06 | search |
 
