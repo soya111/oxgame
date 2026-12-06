@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-06 06:27 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-06 09:27 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2919)
+## Better than the published record (2922)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2360,9 +2360,11 @@ no floating point; see the README). Gains below
 | square (`csq`) | 416 | 0.025723522357 | 0.025721556152 | 1.966e-06 |
 | square (`csq`) | 424 | 0.025396365719 | 0.025393192950 | 3.173e-06 |
 | square (`csq`) | 447 | 0.024954404733 | 0.024953885177 | 5.196e-07 |
+| square (`csq`) | 506 | 0.023322551957 | 0.023313404379 | 9.148e-06 |
 | square (`csq`) | 508 | 0.023255809753 | 0.023245666174 | 1.014e-05 |
 | square (`csq`) | 509 | 0.023233718480 | 0.023233386660 | 3.318e-07 |
 | square (`csq`) | 520 | 0.023080056511 | 0.023068486583 | 1.157e-05 |
+| square (`csq`) | 522 | 0.023050656367 | 0.023042109322 | 8.547e-06 |
 | square (`csq`) | 527 | 0.022955218776 | 0.022954824572 | 3.942e-07 |
 | square (`csq`) | 531 | 0.022868079935 | 0.022867158331 | 9.216e-07 |
 | square (`csq`) | 544 | 0.022496295030 | 0.022495931631 | 3.634e-07 |
@@ -2370,6 +2372,7 @@ no floating point; see the README). Gains below
 | square (`csq`) | 564 | 0.022160841553 | 0.022160222409 | 6.191e-07 |
 | square (`csq`) | 565 | 0.022146852318 | 0.022146137979 | 7.143e-07 |
 | square (`csq`) | 568 | 0.022127618881 | 0.022122397808 | 5.221e-06 |
+| square (`csq`) | 569 | 0.022118211051 | 0.022117788401 | 4.226e-07 |
 | square (`csq`) | 573 | 0.021999809808 | 0.021999395038 | 4.148e-07 |
 | square (`csq`) | 574 | 0.021996281193 | 0.021970710137 | 2.557e-05 |
 | square (`csq`) | 575 | 0.021960227631 | 0.021957301920 | 2.926e-06 |

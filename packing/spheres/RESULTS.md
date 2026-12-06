@@ -1,6 +1,6 @@
 # Spheres in a ball or cube: results
 
-Updated 2026-12-06 06:27 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
+Updated 2026-12-06 09:27 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
 Every packing listed is proven valid by `tools/sphere_results.py` (exact rational arithmetic).
 Gains below 1e-07 are not counted. *polish*: local optimization of the published packing only;
 *search*: an arrangement found by the search.
@@ -23,7 +23,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 586 | 0.101083389555 | 0.101080252287 | 3.137e-06 | search |
 | 965 | 0.085961827090 | 0.085959637651 | 2.189e-06 | polish |
 
-## scu (165)
+## scu (169)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
@@ -117,6 +117,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 502 | 0.066857872857 | 0.066032444723 | 8.254e-04 | search |
 | 503 | 0.066079845508 | 0.066078996237 | 8.493e-07 | polish |
 | 504 | 0.065980943427 | 0.065973477655 | 7.466e-06 | polish |
+| 505 | 0.065977082076 | 0.065970964549 | 6.118e-06 | search |
 | 506 | 0.065969005126 | 0.065968074965 | 9.302e-07 | polish |
 | 507 | 0.065946428058 | 0.065945970535 | 4.575e-07 | polish |
 | 510 | 0.065924665506 | 0.065917987249 | 6.678e-06 | search |
@@ -124,9 +125,11 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 515 | 0.065873634607 | 0.065868028727 | 5.606e-06 | search |
 | 517 | 0.065860271236 | 0.065860034553 | 2.367e-07 | search |
 | 520 | 0.065855637388 | 0.065853699254 | 1.938e-06 | search |
+| 523 | 0.065843967192 | 0.065842059337 | 1.908e-06 | search |
 | 525 | 0.065832412335 | 0.065827922523 | 4.490e-06 | search |
 | 539 | 0.065326449912 | 0.065307667610 | 1.878e-05 | search |
 | 551 | 0.064970810142 | 0.064848646558 | 1.222e-04 | search |
+| 554 | 0.064630785124 | 0.064603541717 | 2.724e-05 | search |
 | 555 | 0.064366864624 | 0.064269785995 | 9.708e-05 | search |
 | 557 | 0.064290599279 | 0.064238107449 | 5.249e-05 | search |
 | 558 | 0.064184911312 | 0.064107308321 | 7.760e-05 | search |
@@ -135,6 +138,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 562 | 0.064059125892 | 0.064030864359 | 2.826e-05 | search |
 | 563 | 0.064016514867 | 0.064015216150 | 1.299e-06 | search |
 | 575 | 0.063815079998 | 0.063813814348 | 1.266e-06 | search |
+| 576 | 0.063815510254 | 0.063813684070 | 1.826e-06 | search |
 | 601 | 0.063136080589 | 0.062799543350 | 3.365e-04 | search |
 | 602 | 0.062906716619 | 0.062855670603 | 5.105e-05 | search |
 | 603 | 0.062818870862 | 0.062818749738 | 1.211e-07 | polish |
@@ -215,12 +219,10 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 421 | 0.070166646624 | 0.070181558433 | -1.491e-05 | search |
 | 423 | 0.070159924985 | 0.070161824168 | -1.899e-06 | search |
 | 456 | 0.068161647965 | 0.068175596188 | -1.395e-05 | search |
-| 505 | 0.065942002372 | 0.065970964549 | -2.896e-05 | search |
 | 509 | 0.065910236931 | 0.065938752708 | -2.852e-05 | search |
 | 513 | 0.065876262007 | 0.065884033633 | -7.772e-06 | search |
 | 518 | 0.065849198122 | 0.065859904580 | -1.071e-05 | search |
 | 521 | 0.065846585281 | 0.065853656998 | -7.072e-06 | search |
-| 554 | 0.064553675332 | 0.064603541717 | -4.987e-05 | search |
 | 556 | 0.064201841924 | 0.064357120188 | -1.553e-04 | search |
 | 561 | 0.064069646237 | 0.064095533240 | -2.589e-05 | search |
 | 573 | 0.063835762475 | 0.063863825761 | -2.806e-05 | search |
