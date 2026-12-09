@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-09 06:19 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-09 09:20 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2935)
+## Better than the published record (2937)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2298,6 +2298,7 @@ no floating point; see the README). Gains below
 | circle (`cci`) | 1456 | 0.024483555816 | 0.024481709636 | 1.846e-06 |
 | circle (`cci`) | 1459 | 0.024457412780 | 0.024451535100 | 5.878e-06 |
 | circle (`cci`) | 1463 | 0.024433992426 | 0.024432834999 | 1.157e-06 |
+| circle (`cci`) | 1465 | 0.024425603494 | 0.024420960755 | 4.643e-06 |
 | circle (`cci`) | 1474 | 0.024362654790 | 0.024361657721 | 9.971e-07 |
 | circle (`cci`) | 1501 | 0.024142160462 | 0.024133052109 | 9.108e-06 |
 | circle (`cci`) | 1502 | 0.024127263604 | 0.024125716688 | 1.547e-06 |
@@ -2465,6 +2466,7 @@ no floating point; see the README). Gains below
 | square (`csq`) | 1334 | 0.014479745763 | 0.014477702541 | 2.043e-06 |
 | square (`csq`) | 1408 | 0.014109544224 | 0.014103421528 | 6.123e-06 |
 | square (`csq`) | 1416 | 0.014089346279 | 0.014084922053 | 4.424e-06 |
+| square (`csq`) | 1492 | 0.013728438279 | 0.013726601413 | 1.837e-06 |
 | square (`csq`) | 1554 | 0.013442114026 | 0.013439863309 | 2.251e-06 |
 | square (`csq`) | 1562 | 0.013421623033 | 0.013421192254 | 4.308e-07 |
 | square (`csq`) | 1571 | 0.013392416347 | 0.013378943211 | 1.347e-05 |
@@ -2945,7 +2947,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 200 | 0.063775960722 | 0.063775074264 | 8.865e-07 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (835)
+## Matched or passed by a later update of the record table (834)
 
 Kept in `circles/best/`, not counted above.
 
@@ -3335,7 +3337,6 @@ Kept in `circles/best/`, not counted above.
 | circle (`cci`) | 1458 | 0.024471153440 | 0.024471992575 | -8.391e-07 |
 | circle (`cci`) | 1460 | 0.024445207371 | 0.024450139293 | -4.932e-06 |
 | circle (`cci`) | 1464 | 0.024426906939 | 0.024429611390 | -2.704e-06 |
-| circle (`cci`) | 1465 | 0.024420168126 | 0.024420960755 | -7.926e-07 |
 | circle (`cci`) | 1471 | 0.024377812022 | 0.024385887208 | -8.075e-06 |
 | circle (`cci`) | 1482 | 0.024309111941 | 0.024309340472 | -2.285e-07 |
 | circle (`cci`) | 1483 | 0.024305997388 | 0.024305907027 | 9.036e-08 |
