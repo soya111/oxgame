@@ -1,11 +1,11 @@
 # Spheres in a ball or cube: results
 
-Updated 2026-12-10 00:18 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
+Updated 2026-12-10 03:19 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
 Every packing listed is proven valid by `tools/sphere_results.py` (exact rational arithmetic).
 Gains below 1e-07 are not counted. *polish*: local optimization of the published packing only;
 *search*: an arrangement found by the search.
 
-## ssp (13)
+## ssp (17)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
@@ -22,8 +22,12 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 512 | 0.105757005420 | 0.105753822823 | 3.183e-06 | search |
 | 586 | 0.101083389555 | 0.101080252287 | 3.137e-06 | search |
 | 965 | 0.085961827090 | 0.085959637651 | 2.189e-06 | polish |
+| 1721 | 0.071229682495 | 0.070981137421 | 2.485e-04 | search |
+| 1745 | 0.070893758644 | 0.070734939495 | 1.588e-04 | search |
+| 2243 | 0.065467716810 | 0.065345115191 | 1.226e-04 | search |
+| 2491 | 0.063390073958 | 0.063260037650 | 1.300e-04 | search |
 
-## scu (181)
+## scu (182)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
@@ -200,6 +204,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 939 | 0.054648937783 | 0.054573289731 | 7.565e-05 | polish |
 | 940 | 0.054565820440 | 0.054393412942 | 1.724e-04 | polish |
 | 941 | 0.054393736367 | 0.054390502036 | 3.234e-06 | polish |
+| 942 | 0.054436842839 | 0.054390494590 | 4.635e-05 | search |
 | 944 | 0.054339468367 | 0.054319762723 | 1.971e-05 | search |
 | 948 | 0.054252537003 | 0.054246640331 | 5.897e-06 | search |
 | 949 | 0.054250538605 | 0.054226942700 | 2.360e-05 | search |
@@ -248,7 +253,6 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 799 | 0.057357947715 | 0.057362813688 | -4.866e-06 | search |
 | 800 | 0.057357947877 | 0.057362813689 | -4.866e-06 | search |
 | 879 | 0.055645563674 | 0.055648434511 | -2.871e-06 | polish |
-| 942 | 0.054356194192 | 0.054390494590 | -3.430e-05 | polish |
 | 943 | 0.054341101000 | 0.054352910069 | -1.181e-05 | polish |
 | 945 | 0.054260273227 | 0.054260962383 | -6.892e-07 | polish |
 | 951 | 0.054157969079 | 0.054210746942 | -5.278e-05 | search |
