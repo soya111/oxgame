@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-10 05:16 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-10 08:16 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2940)
+## Better than the published record (2941)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2463,6 +2463,7 @@ no floating point; see the README). Gains below
 | square (`csq`) | 1055 | 0.016230490814 | 0.016229568991 | 9.218e-07 |
 | square (`csq`) | 1056 | 0.016220470532 | 0.016207176912 | 1.329e-05 |
 | square (`csq`) | 1167 | 0.015515181376 | 0.015495650323 | 1.953e-05 |
+| square (`csq`) | 1170 | 0.015475128964 | 0.015472761726 | 2.367e-06 |
 | square (`csq`) | 1190 | 0.015306503665 | 0.015302339782 | 4.164e-06 |
 | square (`csq`) | 1221 | 0.015150356897 | 0.015145824541 | 4.532e-06 |
 | square (`csq`) | 1269 | 0.014869653851 | 0.014855689223 | 1.396e-05 |
@@ -2950,7 +2951,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 200 | 0.063775960722 | 0.063775074264 | 8.865e-07 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (834)
+## Matched or passed by a later update of the record table (833)
 
 Kept in `circles/best/`, not counted above.
 
@@ -3512,7 +3513,6 @@ Kept in `circles/best/`, not counted above.
 | square (`csq`) | 1134 | 0.015701981609 | 0.015702264533 | -2.829e-07 |
 | square (`csq`) | 1151 | 0.015581626302 | 0.015584866573 | -3.240e-06 |
 | square (`csq`) | 1159 | 0.015562089109 | 0.015572720872 | -1.063e-05 |
-| square (`csq`) | 1170 | 0.015466454328 | 0.015472761726 | -6.307e-06 |
 | square (`csq`) | 1209 | 0.015165058688 | 0.015217103900 | -5.205e-05 |
 | square (`csq`) | 1220 | 0.015139155541 | 0.015152614833 | -1.346e-05 |
 | square (`csq`) | 1224 | 0.015134567786 | 0.015151638798 | -1.707e-05 |
