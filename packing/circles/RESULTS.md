@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-11 00:18 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-11 03:19 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2942)
+## Better than the published record (2947)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -1481,6 +1481,7 @@ no floating point; see the README). Gains below
 | right triangle (`crt`) | 182 | 0.026894464524 | 0.026891797614 | 2.667e-06 |
 | right triangle (`crt`) | 183 | 0.026832864805 | 0.026830965024 | 1.900e-06 |
 | right triangle (`crt`) | 184 | 0.026769626935 | 0.026759618891 | 1.001e-05 |
+| right triangle (`crt`) | 185 | 0.026695102080 | 0.026694402398 | 6.997e-07 |
 | right triangle (`crt`) | 186 | 0.026630362150 | 0.026628562481 | 1.800e-06 |
 | right triangle (`crt`) | 188 | 0.026484519432 | 0.026481836582 | 2.683e-06 |
 | right triangle (`crt`) | 190 | 0.026360685657 | 0.026356945835 | 3.740e-06 |
@@ -2854,13 +2855,16 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 79 | 0.099736769563 | 0.099735335856 | 1.434e-06 |
 | 16-gon (`cxd`) | 80 | 0.099262453278 | 0.099261921501 | 5.318e-07 |
 | 16-gon (`cxd`) | 81 | 0.098809660353 | 0.098809547404 | 1.129e-07 |
+| 16-gon (`cxd`) | 82 | 0.098387931174 | 0.098387825085 | 1.061e-07 |
 | 16-gon (`cxd`) | 85 | 0.096802911864 | 0.096800013134 | 2.899e-06 |
 | 16-gon (`cxd`) | 86 | 0.095884349066 | 0.095884090091 | 2.590e-07 |
+| 16-gon (`cxd`) | 88 | 0.094621710059 | 0.094621460822 | 2.492e-07 |
 | 16-gon (`cxd`) | 89 | 0.094138840283 | 0.094136751728 | 2.089e-06 |
 | 16-gon (`cxd`) | 90 | 0.093633617330 | 0.093630994308 | 2.623e-06 |
 | 16-gon (`cxd`) | 92 | 0.092645057861 | 0.092636810667 | 8.247e-06 |
 | 16-gon (`cxd`) | 94 | 0.091749124050 | 0.091745732828 | 3.391e-06 |
 | 16-gon (`cxd`) | 95 | 0.091292149219 | 0.091292035235 | 1.140e-07 |
+| 16-gon (`cxd`) | 96 | 0.090828882925 | 0.090816942618 | 1.194e-05 |
 | 16-gon (`cxd`) | 97 | 0.090387400715 | 0.090384196570 | 3.204e-06 |
 | 16-gon (`cxd`) | 98 | 0.090015237384 | 0.089997526545 | 1.771e-05 |
 | 16-gon (`cxd`) | 99 | 0.089692285241 | 0.089677133347 | 1.515e-05 |
@@ -2897,6 +2901,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 139 | 0.075957322494 | 0.075957199993 | 1.225e-07 |
 | 16-gon (`cxd`) | 140 | 0.075699321982 | 0.075699064836 | 2.571e-07 |
 | 16-gon (`cxd`) | 141 | 0.075368453956 | 0.075352995070 | 1.546e-05 |
+| 16-gon (`cxd`) | 142 | 0.075127207279 | 0.075127057404 | 1.499e-07 |
 | 16-gon (`cxd`) | 143 | 0.074897111242 | 0.074886459294 | 1.065e-05 |
 | 16-gon (`cxd`) | 144 | 0.074635258454 | 0.074620428867 | 1.483e-05 |
 | 16-gon (`cxd`) | 145 | 0.074365724831 | 0.074365483672 | 2.412e-07 |
