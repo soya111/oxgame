@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-11 22:22 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-12 00:44 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2951)
+## Better than the published record (2953)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -976,6 +976,7 @@ no floating point; see the README). Gains below
 | 1 x 0.4 rectangle (`crc_400`) | 108 | 0.031420445968 | 0.031414377532 | 6.068e-06 |
 | 1 x 0.4 rectangle (`crc_400`) | 109 | 0.031356158111 | 0.031350372910 | 5.785e-06 |
 | 1 x 0.4 rectangle (`crc_400`) | 113 | 0.030457440271 | 0.030444669102 | 1.277e-05 |
+| 1 x 0.4 rectangle (`crc_400`) | 114 | 0.030312527377 | 0.030307368799 | 5.159e-06 |
 | 1 x 0.4 rectangle (`crc_400`) | 115 | 0.030165149891 | 0.030164462966 | 6.869e-07 |
 | 1 x 0.4 rectangle (`crc_400`) | 120 | 0.029522306312 | 0.029514485727 | 7.821e-06 |
 | 1 x 0.4 rectangle (`crc_400`) | 122 | 0.029322098603 | 0.029319431505 | 2.667e-06 |
@@ -1398,6 +1399,7 @@ no floating point; see the README). Gains below
 | 1 x 0.1 rectangle (`crc_100`) | 91 | 0.016573623699 | 0.016568554990 | 5.069e-06 |
 | 1 x 0.1 rectangle (`crc_100`) | 97 | 0.015920639971 | 0.015919736978 | 9.030e-07 |
 | 1 x 0.1 rectangle (`crc_100`) | 103 | 0.015418600798 | 0.015416585612 | 2.015e-06 |
+| 1 x 0.1 rectangle (`crc_100`) | 109 | 0.015024786987 | 0.015022871390 | 1.916e-06 |
 | 1 x 0.1 rectangle (`crc_100`) | 145 | 0.013565234970 | 0.013564814638 | 4.203e-07 |
 | 1 x 0.1 rectangle (`crc_100`) | 146 | 0.013537640255 | 0.013537532365 | 1.079e-07 |
 | 1 x 0.1 rectangle (`crc_100`) | 149 | 0.013269657163 | 0.013269221056 | 4.361e-07 |
