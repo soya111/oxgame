@@ -1,6 +1,6 @@
 # Spheres in a ball or cube: results
 
-Updated 2026-12-12 09:45 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
+Updated 2026-12-12 12:45 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
 Every packing listed is proven valid by `tools/sphere_results.py` (exact rational arithmetic).
 Gains below 1e-07 are not counted. *polish*: local optimization of the published packing only;
 *search*: an arrangement found by the search.
@@ -28,7 +28,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 2491 | 0.063390073958 | 0.063260037650 | 1.300e-04 | search |
 | 4537 | 0.052299554428 | 0.052253150638 | 4.640e-05 | search |
 
-## scu (184)
+## scu (186)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
@@ -211,7 +211,9 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 944 | 0.054339468367 | 0.054319762723 | 1.971e-05 | search |
 | 948 | 0.054252537003 | 0.054246640331 | 5.897e-06 | search |
 | 949 | 0.054250538605 | 0.054226942700 | 2.360e-05 | search |
+| 951 | 0.054212942182 | 0.054210746942 | 2.195e-06 | search |
 | 955 | 0.054187914312 | 0.054185624424 | 2.290e-06 | search |
+| 956 | 0.054178579513 | 0.054173881016 | 4.698e-06 | search |
 | 959 | 0.054146695373 | 0.054146103237 | 5.921e-07 | search |
 | 964 | 0.054133590374 | 0.054130226857 | 3.364e-06 | search |
 | 975 | 0.054067097953 | 0.054058573263 | 8.525e-06 | search |
@@ -257,7 +259,6 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 879 | 0.055645563674 | 0.055648434511 | -2.871e-06 | polish |
 | 943 | 0.054341101000 | 0.054352910069 | -1.181e-05 | polish |
 | 945 | 0.054260273227 | 0.054260962383 | -6.892e-07 | polish |
-| 951 | 0.054157969079 | 0.054210746942 | -5.278e-05 | search |
 | 952 | 0.054123043237 | 0.054218000746 | -9.496e-05 | search |
 | 954 | 0.054094486226 | 0.054188568818 | -9.408e-05 | search |
 

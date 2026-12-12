@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-12 09:45 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-12 12:45 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2957)
+## Better than the published record (2960)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -897,6 +897,7 @@ no floating point; see the README). Gains below
 | 1 x 0.5 rectangle (`crc_500`) | 240 | 0.023907270172 | 0.023906597128 | 6.730e-07 |
 | 1 x 0.5 rectangle (`crc_500`) | 241 | 0.023840363262 | 0.023837570898 | 2.792e-06 |
 | 1 x 0.5 rectangle (`crc_500`) | 242 | 0.023816569670 | 0.023816374464 | 1.952e-07 |
+| 1 x 0.5 rectangle (`crc_500`) | 245 | 0.023766888042 | 0.023766787833 | 1.002e-07 |
 | 1 x 0.5 rectangle (`crc_500`) | 247 | 0.023584702613 | 0.023552493214 | 3.221e-05 |
 | 1 x 0.5 rectangle (`crc_500`) | 248 | 0.023496189197 | 0.023493272151 | 2.917e-06 |
 | 1 x 0.5 rectangle (`crc_500`) | 250 | 0.023368369185 | 0.023355890354 | 1.248e-05 |
@@ -912,6 +913,7 @@ no floating point; see the README). Gains below
 | 1 x 0.5 rectangle (`crc_500`) | 261 | 0.022761828872 | 0.022738827243 | 2.300e-05 |
 | 1 x 0.5 rectangle (`crc_500`) | 262 | 0.022745449086 | 0.022738847983 | 6.601e-06 |
 | 1 x 0.5 rectangle (`crc_500`) | 263 | 0.022743063318 | 0.022742944516 | 1.188e-07 |
+| 1 x 0.5 rectangle (`crc_500`) | 265 | 0.022619769329 | 0.022619624327 | 1.450e-07 |
 | 1 x 0.5 rectangle (`crc_500`) | 266 | 0.022551805671 | 0.022545816626 | 5.989e-06 |
 | 1 x 0.5 rectangle (`crc_500`) | 268 | 0.022490771218 | 0.022475576483 | 1.519e-05 |
 | 1 x 0.5 rectangle (`crc_500`) | 269 | 0.022434690567 | 0.022433443041 | 1.248e-06 |
@@ -2472,6 +2474,7 @@ no floating point; see the README). Gains below
 | square (`csq`) | 1036 | 0.016416808804 | 0.016414522526 | 2.286e-06 |
 | square (`csq`) | 1055 | 0.016230490814 | 0.016229568991 | 9.218e-07 |
 | square (`csq`) | 1056 | 0.016220470532 | 0.016207176912 | 1.329e-05 |
+| square (`csq`) | 1160 | 0.015563024160 | 0.015562141382 | 8.828e-07 |
 | square (`csq`) | 1167 | 0.015515181376 | 0.015495650323 | 1.953e-05 |
 | square (`csq`) | 1170 | 0.015475128964 | 0.015472761726 | 2.367e-06 |
 | square (`csq`) | 1190 | 0.015306503665 | 0.015302339782 | 4.164e-06 |
