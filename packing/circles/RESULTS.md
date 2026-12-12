@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-12 18:46 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-12 21:46 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2960)
+## Better than the published record (2962)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2305,6 +2305,7 @@ no floating point; see the README). Gains below
 | circle (`cci`) | 1408 | 0.024900261623 | 0.024892450497 | 7.811e-06 |
 | circle (`cci`) | 1409 | 0.024886302354 | 0.024881125743 | 5.177e-06 |
 | circle (`cci`) | 1434 | 0.024687175543 | 0.024682521417 | 4.654e-06 |
+| circle (`cci`) | 1435 | 0.024673636890 | 0.024672073859 | 1.563e-06 |
 | circle (`cci`) | 1438 | 0.024648726060 | 0.024646701348 | 2.025e-06 |
 | circle (`cci`) | 1439 | 0.024640450684 | 0.024638521837 | 1.929e-06 |
 | circle (`cci`) | 1450 | 0.024537942623 | 0.024537212371 | 7.303e-07 |
@@ -2349,6 +2350,7 @@ no floating point; see the README). Gains below
 | circle (`cci`) | 1718 | 0.022573793310 | 0.022570789582 | 3.004e-06 |
 | circle (`cci`) | 1725 | 0.022531596145 | 0.022530280738 | 1.315e-06 |
 | circle (`cci`) | 1753 | 0.022389946365 | 0.022386372548 | 3.574e-06 |
+| circle (`cci`) | 1782 | 0.022169589764 | 0.022166961793 | 2.628e-06 |
 | circle (`cci`) | 1794 | 0.022090890163 | 0.022084728968 | 6.161e-06 |
 | circle (`cci`) | 1797 | 0.022073756111 | 0.022070864835 | 2.891e-06 |
 | circle (`cci`) | 1798 | 0.022073491163 | 0.022065697771 | 7.793e-06 |
