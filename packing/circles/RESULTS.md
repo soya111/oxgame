@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-12 00:44 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-12 03:44 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2953)
+## Better than the published record (2955)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -282,6 +282,7 @@ no floating point; see the README). Gains below
 | 1 x 0.8 rectangle (`crc_800`) | 404 | 0.023277619595 | 0.023277504668 | 1.149e-07 |
 | 1 x 0.8 rectangle (`crc_800`) | 405 | 0.023246313432 | 0.023245345069 | 9.684e-07 |
 | 1 x 0.8 rectangle (`crc_800`) | 406 | 0.023233330886 | 0.023232681282 | 6.496e-07 |
+| 1 x 0.8 rectangle (`crc_800`) | 407 | 0.023220920273 | 0.023219373669 | 1.547e-06 |
 | 1 x 0.8 rectangle (`crc_800`) | 408 | 0.023208130027 | 0.023200767069 | 7.363e-06 |
 | 1 x 0.8 rectangle (`crc_800`) | 409 | 0.023166998996 | 0.023166295061 | 7.039e-07 |
 | 1 x 0.8 rectangle (`crc_800`) | 410 | 0.023133689489 | 0.023131426655 | 2.263e-06 |
@@ -2410,6 +2411,7 @@ no floating point; see the README). Gains below
 | square (`csq`) | 673 | 0.020311485444 | 0.020310494527 | 9.909e-07 |
 | square (`csq`) | 674 | 0.020277220296 | 0.020273078420 | 4.142e-06 |
 | square (`csq`) | 676 | 0.020228366926 | 0.020226401811 | 1.965e-06 |
+| square (`csq`) | 677 | 0.020213130671 | 0.020211441977 | 1.689e-06 |
 | square (`csq`) | 703 | 0.019887762986 | 0.019886822823 | 9.402e-07 |
 | square (`csq`) | 714 | 0.019779721964 | 0.019779483810 | 2.382e-07 |
 | square (`csq`) | 720 | 0.019654216208 | 0.019654025040 | 1.912e-07 |
@@ -2963,7 +2965,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 200 | 0.063775960722 | 0.063775074264 | 8.865e-07 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (832)
+## Matched or passed by a later update of the record table (831)
 
 Kept in `circles/best/`, not counted above.
 
@@ -3474,7 +3476,6 @@ Kept in `circles/best/`, not counted above.
 | square (`csq`) | 629 | 0.020959112119 | 0.020975232012 | -1.612e-05 |
 | square (`csq`) | 636 | 0.020879279256 | 0.020879787892 | -5.086e-07 |
 | square (`csq`) | 675 | 0.020239470169 | 0.020246542387 | -7.072e-06 |
-| square (`csq`) | 677 | 0.020204008732 | 0.020211441977 | -7.433e-06 |
 | square (`csq`) | 681 | 0.020156381219 | 0.020157916324 | -1.535e-06 |
 | square (`csq`) | 690 | 0.020031823572 | 0.020034184201 | -2.361e-06 |
 | square (`csq`) | 705 | 0.019870817554 | 0.019879600937 | -8.783e-06 |
