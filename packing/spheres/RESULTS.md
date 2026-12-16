@@ -1,6 +1,6 @@
 # Spheres in a ball or cube: results
 
-Updated 2026-12-16 18:21 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
+Updated 2026-12-16 21:21 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
 Every packing listed is proven valid by `tools/sphere_results.py` (exact rational arithmetic).
 Gains below 1e-07 are not counted. *polish*: local optimization of the published packing only;
 *search*: an arrangement found by the search.
@@ -30,7 +30,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 3151 | 0.058705751167 | 0.058662457790 | 4.329e-05 | search |
 | 4537 | 0.052299554428 | 0.052253150638 | 4.640e-05 | search |
 
-## scu (188)
+## scu (191)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
@@ -195,11 +195,13 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 805 | 0.057033602207 | 0.057032736253 | 8.660e-07 | polish |
 | 806 | 0.057013595176 | 0.056998279608 | 1.532e-05 | search |
 | 809 | 0.057007241783 | 0.056995277527 | 1.196e-05 | search |
+| 810 | 0.056998978858 | 0.056987612432 | 1.137e-05 | search |
 | 813 | 0.056960021460 | 0.056959450362 | 5.711e-07 | search |
 | 865 | 0.056401967782 | 0.056157206365 | 2.448e-04 | search |
 | 866 | 0.056253100256 | 0.056168364524 | 8.474e-05 | search |
 | 871 | 0.056051168635 | 0.055949877331 | 1.013e-04 | search |
 | 872 | 0.055835945128 | 0.055800272810 | 3.567e-05 | search |
+| 875 | 0.055749191032 | 0.055746736483 | 2.455e-06 | search |
 | 876 | 0.055748827658 | 0.055746736483 | 2.091e-06 | search |
 | 877 | 0.055746162712 | 0.055688699744 | 5.746e-05 | search |
 | 878 | 0.055681242026 | 0.055663298177 | 1.794e-05 | search |
@@ -212,6 +214,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 940 | 0.054565820440 | 0.054393412942 | 1.724e-04 | polish |
 | 941 | 0.054393736367 | 0.054390502036 | 3.234e-06 | polish |
 | 942 | 0.054436842839 | 0.054390494590 | 4.635e-05 | search |
+| 943 | 0.054404759205 | 0.054352910069 | 5.185e-05 | search |
 | 944 | 0.054339468367 | 0.054319762723 | 1.971e-05 | search |
 | 948 | 0.054252537003 | 0.054246640331 | 5.897e-06 | search |
 | 949 | 0.054250538605 | 0.054226942700 | 2.360e-05 | search |
@@ -261,7 +264,6 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 799 | 0.057357947715 | 0.057362813688 | -4.866e-06 | search |
 | 800 | 0.057357947877 | 0.057362813689 | -4.866e-06 | search |
 | 879 | 0.055645563674 | 0.055648434511 | -2.871e-06 | polish |
-| 943 | 0.054341101000 | 0.054352910069 | -1.181e-05 | polish |
 | 945 | 0.054260273227 | 0.054260962383 | -6.892e-07 | polish |
 | 952 | 0.054123043237 | 0.054218000746 | -9.496e-05 | search |
 | 954 | 0.054094486226 | 0.054188568818 | -9.408e-05 | search |
