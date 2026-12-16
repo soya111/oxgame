@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-16 06:19 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-16 09:20 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2843)
+## Better than the published record (2845)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -716,6 +716,7 @@ no floating point; see the README). Gains below
 | 1 x 0.6 rectangle (`crc_600`) | 213 | 0.027519123501 | 0.027487455252 | 3.167e-05 |
 | 1 x 0.6 rectangle (`crc_600`) | 214 | 0.027434850983 | 0.027418806577 | 1.604e-05 |
 | 1 x 0.6 rectangle (`crc_600`) | 215 | 0.027372983834 | 0.027366792507 | 6.191e-06 |
+| 1 x 0.6 rectangle (`crc_600`) | 216 | 0.027370531246 | 0.027352575634 | 1.796e-05 |
 | 1 x 0.6 rectangle (`crc_600`) | 217 | 0.027298987558 | 0.027224150610 | 7.484e-05 |
 | 1 x 0.6 rectangle (`crc_600`) | 218 | 0.027287524131 | 0.027164056488 | 1.235e-04 |
 | 1 x 0.6 rectangle (`crc_600`) | 219 | 0.027273896302 | 0.027087661398 | 1.862e-04 |
@@ -2394,6 +2395,7 @@ no floating point; see the README). Gains below
 | square (`csq`) | 522 | 0.023050656367 | 0.023042109322 | 8.547e-06 |
 | square (`csq`) | 527 | 0.022955218776 | 0.022954824572 | 3.942e-07 |
 | square (`csq`) | 531 | 0.022868079935 | 0.022867158331 | 9.216e-07 |
+| square (`csq`) | 543 | 0.022521389921 | 0.022506957695 | 1.443e-05 |
 | square (`csq`) | 544 | 0.022496295030 | 0.022495931631 | 3.634e-07 |
 | square (`csq`) | 556 | 0.022280531050 | 0.022275811618 | 4.719e-06 |
 | square (`csq`) | 564 | 0.022160841553 | 0.022160222409 | 6.191e-07 |
