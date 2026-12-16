@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-16 00:19 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-16 03:19 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2838)
+## Better than the published record (2843)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2664,6 +2664,11 @@ no floating point; see the README). Gains below
 | 6-gon (`chx`) | 286 | 0.050013459668 | 0.050013257187 | 2.025e-07 |
 | 6-gon (`chx`) | 296 | 0.049286545930 | 0.049286362872 | 1.831e-07 |
 | 6-gon (`chx`) | 297 | 0.049252902344 | 0.049251673367 | 1.229e-06 |
+| 6-gon (`chx`) | 301 | 0.048727343645 | 0.048727074840 | 2.688e-07 |
+| 6-gon (`chx`) | 332 | 0.046508581476 | 0.046506163435 | 2.418e-06 |
+| 6-gon (`chx`) | 398 | 0.042579421373 | 0.042573624416 | 5.797e-06 |
+| 6-gon (`chx`) | 463 | 0.039758814145 | 0.039755247498 | 3.567e-06 |
+| 6-gon (`chx`) | 464 | 0.039758201944 | 0.039754203122 | 3.999e-06 |
 | 7-gon (`chp`) | 40 | 0.131195176314 | 0.131172331145 | 2.285e-05 |
 | 7-gon (`chp`) | 44 | 0.125772088503 | 0.125733507990 | 3.858e-05 |
 | 7-gon (`chp`) | 45 | 0.124817291182 | 0.124809399321 | 7.892e-06 |
