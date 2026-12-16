@@ -1,6 +1,6 @@
 # Spheres in a ball or cube: results
 
-Updated 2026-12-13 06:18 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
+Updated 2026-12-16 00:19 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
 Every packing listed is proven valid by `tools/sphere_results.py` (exact rational arithmetic).
 Gains below 1e-07 are not counted. *polish*: local optimization of the published packing only;
 *search*: an arrangement found by the search.
@@ -273,7 +273,7 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 75 | 0.258093089169 | 0.258088554129 | 4.535e-06 | search |
 | 77 | 0.257465003389 | 0.257434674091 | 3.033e-05 | search |
 | 78 | 0.256963011772 | 0.256959286607 | 3.725e-06 | search |
-| 79 | 0.256565462727 | 0.256468334445 | 9.713e-05 | search |
+| 79 | 0.256565462727 | 0.256468334454 | 9.713e-05 | search |
 | 80 | 0.255467352002 | 0.255463297529 | 4.054e-06 | search |
 | 81 | 0.254078667529 | 0.254059670121 | 1.900e-05 | search |
 | 83 | 0.252009994934 | 0.252008379119 | 1.616e-06 | search |
@@ -309,11 +309,11 @@ Matched or passed by a later update of the record table (kept in `spheres/best/h
 | 71 | 0.260669674516 | 0.260669830145 | -1.556e-07 | search |
 | 72 | 0.260132048197 | 0.260132434476 | -3.863e-07 | search |
 | 73 | 0.259381306414 | 0.259382997415 | -1.691e-06 | search |
-| 74 | 0.258526020796 | 0.258529765979 | -3.745e-06 | search |
+| 74 | 0.258526020796 | 0.258529765982 | -3.745e-06 | search |
 | 89 | 0.248002171477 | 0.248003803002 | -1.632e-06 | search |
 | 93 | 0.246503710513 | 0.246503723824 | -1.331e-08 | polish |
 | 94 | 0.245942532191 | 0.245944061033 | -1.529e-06 | search |
-| 101 | 0.242335749360 | 0.242337342915 | -1.594e-06 | search |
+| 101 | 0.242335749360 | 0.242337342917 | -1.594e-06 | search |
 | 107 | 0.239124238155 | 0.239124616849 | -3.787e-07 | search |
 | 112 | 0.237181679503 | 0.237187137975 | -5.458e-06 | search |
 | 113 | 0.236797109484 | 0.236862211395 | -6.510e-05 | search |
