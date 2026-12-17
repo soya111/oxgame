@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-17 15:38 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-17 18:39 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2566)
+## Better than the published record (2570)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -1967,6 +1967,7 @@ no floating point; see the README). Gains below
 | half disk (`csc`) | 198 | 0.046116031925 | 0.046111764901 | 4.267e-06 |
 | half disk (`csc`) | 201 | 0.045818239362 | 0.045812669537 | 5.570e-06 |
 | half disk (`csc`) | 202 | 0.045722546591 | 0.045706988397 | 1.556e-05 |
+| half disk (`csc`) | 203 | 0.045614695720 | 0.045611996632 | 2.699e-06 |
 | half disk (`csc`) | 204 | 0.045510218153 | 0.045507844992 | 2.373e-06 |
 | half disk (`csc`) | 205 | 0.045429165950 | 0.045415032203 | 1.413e-05 |
 | half disk (`csc`) | 208 | 0.045038822076 | 0.045036885120 | 1.937e-06 |
@@ -2313,6 +2314,7 @@ no floating point; see the README). Gains below
 | square (`csq`) | 861 | 0.018022759554 | 0.018022227517 | 5.320e-07 |
 | square (`csq`) | 866 | 0.017965225948 | 0.017963925093 | 1.301e-06 |
 | square (`csq`) | 867 | 0.017965021050 | 0.017964416194 | 6.049e-07 |
+| square (`csq`) | 868 | 0.017965237035 | 0.017962947504 | 2.290e-06 |
 | square (`csq`) | 873 | 0.017899041239 | 0.017894308251 | 4.733e-06 |
 | square (`csq`) | 888 | 0.017692646528 | 0.017690626666 | 2.020e-06 |
 | square (`csq`) | 889 | 0.017686849352 | 0.017678481072 | 8.368e-06 |
@@ -2329,7 +2331,9 @@ no floating point; see the README). Gains below
 | square (`csq`) | 916 | 0.017452737916 | 0.017451973655 | 7.643e-07 |
 | square (`csq`) | 917 | 0.017464199526 | 0.017450100845 | 1.410e-05 |
 | square (`csq`) | 925 | 0.017375891334 | 0.017343225553 | 3.267e-05 |
+| square (`csq`) | 926 | 0.017345272459 | 0.017341069781 | 4.203e-06 |
 | square (`csq`) | 927 | 0.017345225076 | 0.017343392313 | 1.833e-06 |
+| square (`csq`) | 930 | 0.017295900782 | 0.017295060417 | 8.404e-07 |
 | square (`csq`) | 933 | 0.017271290015 | 0.017263745978 | 7.544e-06 |
 | square (`csq`) | 938 | 0.017267385822 | 0.017263535589 | 3.850e-06 |
 | square (`csq`) | 943 | 0.017143771656 | 0.017131793410 | 1.198e-05 |
@@ -2576,7 +2580,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 185 | 0.066160609015 | 0.066114739920 | 4.587e-05 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (1237)
+## Matched or passed by a later update of the record table (1236)
 
 Kept in `circles/best/`, not counted above.
 
@@ -2773,7 +2777,6 @@ Kept in `circles/best/`, not counted above.
 | half disk (`csc`) | 196 | 0.046361973997 | 0.046362600032 | -6.260e-07 |
 | half disk (`csc`) | 199 | 0.046025481722 | 0.046027249151 | -1.767e-06 |
 | half disk (`csc`) | 200 | 0.045930168962 | 0.045932141143 | -1.972e-06 |
-| half disk (`csc`) | 203 | 0.045611193838 | 0.045611996632 | -8.028e-07 |
 | half disk (`csc`) | 206 | 0.045317853087 | 0.045317894068 | -4.098e-08 |
 | half disk (`csc`) | 207 | 0.045160064425 | 0.045164005454 | -3.941e-06 |
 | half disk (`csc`) | 209 | 0.044920287411 | 0.044923581592 | -3.294e-06 |
