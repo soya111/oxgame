@@ -1,6 +1,6 @@
 # Spheres in a ball or cube: results
 
-Updated 2026-12-17 06:37 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
+Updated 2026-12-17 09:38 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
 Every packing listed is proven valid by `tools/sphere_results.py` (exact rational arithmetic).
 Gains below 1e-07 are not counted. *polish*: local optimization of the published packing only;
 *search*: an arrangement found by the search.
@@ -30,7 +30,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 3151 | 0.058705751167 | 0.058662457790 | 4.329e-05 | search |
 | 4537 | 0.052299554428 | 0.052253150638 | 4.640e-05 | search |
 
-## scu (191)
+## scu (192)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
@@ -44,6 +44,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 207 | 0.087661451946 | 0.087581768196 | 7.968e-05 | search |
 | 208 | 0.087562049656 | 0.087540277098 | 2.177e-05 | search |
 | 209 | 0.087513096682 | 0.087503844979 | 9.252e-06 | search |
+| 210 | 0.087513275050 | 0.087513155000 | 1.201e-07 | search |
 | 221 | 0.086448554917 | 0.086206896552 | 2.417e-04 | search |
 | 224 | 0.085576648362 | 0.085556708956 | 1.994e-05 | search |
 | 225 | 0.085378178101 | 0.085354363636 | 2.381e-05 | search |
