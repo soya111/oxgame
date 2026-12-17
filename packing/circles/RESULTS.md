@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-17 18:39 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-17 21:39 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2570)
+## Better than the published record (2580)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -1444,12 +1444,16 @@ no floating point; see the README). Gains below
 | right triangle (`crt`) | 226 | 0.024244640644 | 0.024237005896 | 7.635e-06 |
 | right triangle (`crt`) | 231 | 0.023986655551 | 0.023986378022 | 2.775e-07 |
 | right triangle (`crt`) | 237 | 0.023700409714 | 0.023695719851 | 4.690e-06 |
+| right triangle (`crt`) | 240 | 0.023541651186 | 0.023541273233 | 3.780e-07 |
+| right triangle (`crt`) | 243 | 0.023409207260 | 0.023404406468 | 4.801e-06 |
 | right triangle (`crt`) | 244 | 0.023366307344 | 0.023365524226 | 7.831e-07 |
 | right triangle (`crt`) | 245 | 0.023312826672 | 0.023309922988 | 2.904e-06 |
 | right triangle (`crt`) | 249 | 0.023138015603 | 0.023131709393 | 6.306e-06 |
 | right triangle (`crt`) | 250 | 0.023100071324 | 0.023087146706 | 1.292e-05 |
+| right triangle (`crt`) | 251 | 0.023056371146 | 0.023047974786 | 8.396e-06 |
 | right triangle (`crt`) | 253 | 0.022954595819 | 0.022948034227 | 6.562e-06 |
 | right triangle (`crt`) | 254 | 0.022914971081 | 0.022908673686 | 6.297e-06 |
+| right triangle (`crt`) | 255 | 0.022872583498 | 0.022871615981 | 9.675e-07 |
 | right triangle (`crt`) | 256 | 0.022831424975 | 0.022825725462 | 5.700e-06 |
 | right triangle (`crt`) | 263 | 0.022530593741 | 0.022529145861 | 1.448e-06 |
 | right triangle (`crt`) | 265 | 0.022453226994 | 0.022451090999 | 2.136e-06 |
@@ -1880,6 +1884,7 @@ no floating point; see the README). Gains below
 | quarter disk (`ccq`) | 530 | 0.020213419654 | 0.020206610782 | 6.809e-06 |
 | quarter disk (`ccq`) | 531 | 0.020188967467 | 0.020187871089 | 1.096e-06 |
 | quarter disk (`ccq`) | 532 | 0.020164143813 | 0.020162374359 | 1.769e-06 |
+| quarter disk (`ccq`) | 533 | 0.020147348394 | 0.020147023489 | 3.249e-07 |
 | quarter disk (`ccq`) | 534 | 0.020138816764 | 0.020137672127 | 1.145e-06 |
 | quarter disk (`ccq`) | 535 | 0.020112707986 | 0.020110910704 | 1.797e-06 |
 | quarter disk (`ccq`) | 536 | 0.020100100118 | 0.020099378336 | 7.218e-07 |
@@ -1944,6 +1949,8 @@ no floating point; see the README). Gains below
 | quarter disk (`ccq`) | 599 | 0.019019494435 | 0.019018384780 | 1.110e-06 |
 | quarter disk (`ccq`) | 600 | 0.019000647371 | 0.018995948824 | 4.699e-06 |
 | half disk (`csc`) | 85 | 0.069241404737 | 0.069239671053 | 1.734e-06 |
+| half disk (`csc`) | 118 | 0.059132396996 | 0.059126537081 | 5.860e-06 |
+| half disk (`csc`) | 119 | 0.058842149355 | 0.058839042929 | 3.106e-06 |
 | half disk (`csc`) | 147 | 0.053166442083 | 0.053143142112 | 2.330e-05 |
 | half disk (`csc`) | 150 | 0.052740711719 | 0.052737623345 | 3.088e-06 |
 | half disk (`csc`) | 157 | 0.051673818381 | 0.051672460347 | 1.358e-06 |
@@ -2311,6 +2318,7 @@ no floating point; see the README). Gains below
 | square (`csq`) | 833 | 0.018272659668 | 0.018271210647 | 1.449e-06 |
 | square (`csq`) | 842 | 0.018155697238 | 0.018150138836 | 5.558e-06 |
 | square (`csq`) | 843 | 0.018146300110 | 0.018140490068 | 5.810e-06 |
+| square (`csq`) | 846 | 0.018125450909 | 0.018125046656 | 4.043e-07 |
 | square (`csq`) | 861 | 0.018022759554 | 0.018022227517 | 5.320e-07 |
 | square (`csq`) | 866 | 0.017965225948 | 0.017963925093 | 1.301e-06 |
 | square (`csq`) | 867 | 0.017965021050 | 0.017964416194 | 6.049e-07 |
@@ -2322,6 +2330,7 @@ no floating point; see the README). Gains below
 | square (`csq`) | 899 | 0.017569878315 | 0.017567570019 | 2.308e-06 |
 | square (`csq`) | 902 | 0.017556426911 | 0.017553591574 | 2.835e-06 |
 | square (`csq`) | 904 | 0.017541776820 | 0.017540941417 | 8.354e-07 |
+| square (`csq`) | 905 | 0.017541675164 | 0.017541528937 | 1.462e-07 |
 | square (`csq`) | 908 | 0.017540635861 | 0.017537333415 | 3.302e-06 |
 | square (`csq`) | 909 | 0.017490406478 | 0.017479212434 | 1.119e-05 |
 | square (`csq`) | 910 | 0.017466008586 | 0.017452810319 | 1.320e-05 |
@@ -2339,6 +2348,7 @@ no floating point; see the README). Gains below
 | square (`csq`) | 943 | 0.017143771656 | 0.017131793410 | 1.198e-05 |
 | square (`csq`) | 946 | 0.017115012728 | 0.017110455084 | 4.558e-06 |
 | square (`csq`) | 947 | 0.017132524338 | 0.017104188523 | 2.834e-05 |
+| square (`csq`) | 952 | 0.017103873234 | 0.017089940455 | 1.393e-05 |
 | square (`csq`) | 955 | 0.017073830749 | 0.017069816067 | 4.015e-06 |
 | square (`csq`) | 963 | 0.017011471826 | 0.017011137599 | 3.342e-07 |
 | square (`csq`) | 966 | 0.016999560500 | 0.016998464898 | 1.096e-06 |
@@ -2580,7 +2590,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 185 | 0.066160609015 | 0.066114739920 | 4.587e-05 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (1236)
+## Matched or passed by a later update of the record table (1231)
 
 Kept in `circles/best/`, not counted above.
 
@@ -2676,16 +2686,12 @@ Kept in `circles/best/`, not counted above.
 | right triangle (`crt`) | 236 | 0.023744674281 | 0.023744680035 | -5.754e-09 |
 | right triangle (`crt`) | 238 | 0.023647202931 | 0.023647478710 | -2.758e-07 |
 | right triangle (`crt`) | 239 | 0.023592280768 | 0.023592285452 | -4.684e-09 |
-| right triangle (`crt`) | 240 | 0.023541273223 | 0.023541273233 | -1.046e-11 |
 | right triangle (`crt`) | 241 | 0.023491810629 | 0.023491988935 | -1.783e-07 |
 | right triangle (`crt`) | 242 | 0.023451274584 | 0.023451274585 | -1.492e-12 |
-| right triangle (`crt`) | 243 | 0.023404443313 | 0.023404406468 | 3.685e-08 |
 | right triangle (`crt`) | 246 | 0.023263948399 | 0.023263959868 | -1.147e-08 |
 | right triangle (`crt`) | 247 | 0.023223708481 | 0.023226698513 | -2.990e-06 |
 | right triangle (`crt`) | 248 | 0.023176620048 | 0.023177594785 | -9.747e-07 |
-| right triangle (`crt`) | 251 | 0.023037443635 | 0.023047974786 | -1.053e-05 |
 | right triangle (`crt`) | 252 | 0.022990803499 | 0.022995684317 | -4.881e-06 |
-| right triangle (`crt`) | 255 | 0.022870495338 | 0.022871615981 | -1.121e-06 |
 | right triangle (`crt`) | 257 | 0.022779869712 | 0.022780554733 | -6.850e-07 |
 | right triangle (`crt`) | 258 | 0.022738721135 | 0.022740534527 | -1.813e-06 |
 | right triangle (`crt`) | 259 | 0.022701918203 | 0.022701881800 | 3.640e-08 |
@@ -2734,7 +2740,6 @@ Kept in `circles/best/`, not counted above.
 | half disk (`csc`) | 115 | 0.060009451157 | 0.060009451157 | -6.594e-14 |
 | half disk (`csc`) | 116 | 0.059791259901 | 0.059791633483 | -3.736e-07 |
 | half disk (`csc`) | 117 | 0.059409597053 | 0.059409597053 | -2.236e-13 |
-| half disk (`csc`) | 118 | 0.059126537077 | 0.059126537081 | -4.380e-12 |
 | half disk (`csc`) | 120 | 0.058593298896 | 0.058593328927 | -3.003e-08 |
 | half disk (`csc`) | 121 | 0.058399643204 | 0.058401553970 | -1.911e-06 |
 | half disk (`csc`) | 123 | 0.057936983008 | 0.057936983008 | -5.491e-14 |
