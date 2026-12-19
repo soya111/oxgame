@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-19 11:43 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-19 14:44 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2596)
+## Better than the published record (2597)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2547,6 +2547,7 @@ no floating point; see the README). Gains below
 | square (`csq`) | 9991 | 0.005346824245 | 0.005343280787 | 3.543e-06 |
 | 5-gon (`cpt`) | 134 | 0.068263624952 | 0.068261352367 | 2.273e-06 |
 | 5-gon (`cpt`) | 143 | 0.066182176673 | 0.066178706089 | 3.471e-06 |
+| 5-gon (`cpt`) | 170 | 0.060876930979 | 0.060871042473 | 5.889e-06 |
 | 5-gon (`cpt`) | 171 | 0.060715894676 | 0.060703688831 | 1.221e-05 |
 | 5-gon (`cpt`) | 177 | 0.059675347313 | 0.059662108998 | 1.324e-05 |
 | 5-gon (`cpt`) | 188 | 0.058019517021 | 0.058015653178 | 3.864e-06 |
@@ -2606,7 +2607,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 185 | 0.066160609015 | 0.066114739920 | 4.587e-05 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (1218)
+## Matched or passed by a later update of the record table (1217)
 
 Kept in `circles/best/`, not counted above.
 
@@ -3601,7 +3602,6 @@ Kept in `circles/best/`, not counted above.
 | 5-gon (`cpt`) | 167 | 0.061377450818 | 0.061390427360 | -1.298e-05 |
 | 5-gon (`cpt`) | 168 | 0.061199588895 | 0.061199673021 | -8.413e-08 |
 | 5-gon (`cpt`) | 169 | 0.061046814101 | 0.061046970954 | -1.569e-07 |
-| 5-gon (`cpt`) | 170 | 0.060870995993 | 0.060871042473 | -4.648e-08 |
 | 5-gon (`cpt`) | 172 | 0.060537709983 | 0.060538527370 | -8.174e-07 |
 | 5-gon (`cpt`) | 173 | 0.060357506574 | 0.060357656101 | -1.495e-07 |
 | 5-gon (`cpt`) | 174 | 0.060209697585 | 0.060209919435 | -2.218e-07 |
