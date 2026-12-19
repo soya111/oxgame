@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-19 20:44 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-19 23:01 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2599)
+## Better than the published record (2601)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2565,9 +2565,11 @@ no floating point; see the README). Gains below
 | 6-gon (`chx`) | 205 | 0.058879564742 | 0.058875193811 | 4.371e-06 |
 | 6-gon (`chx`) | 206 | 0.058833619744 | 0.058832667786 | 9.520e-07 |
 | 6-gon (`chx`) | 218 | 0.057070327923 | 0.057070036964 | 2.910e-07 |
+| 6-gon (`chx`) | 263 | 0.052321780986 | 0.052316608814 | 5.172e-06 |
 | 6-gon (`chx`) | 266 | 0.052216338145 | 0.052214807001 | 1.531e-06 |
 | 6-gon (`chx`) | 272 | 0.051272574544 | 0.051272372042 | 2.025e-07 |
 | 6-gon (`chx`) | 273 | 0.051147869043 | 0.051147575057 | 2.940e-07 |
+| 6-gon (`chx`) | 281 | 0.050382683235 | 0.050376299900 | 6.383e-06 |
 | 6-gon (`chx`) | 282 | 0.050267155250 | 0.050260905545 | 6.250e-06 |
 | 6-gon (`chx`) | 286 | 0.050013459668 | 0.050013257187 | 2.025e-07 |
 | 6-gon (`chx`) | 296 | 0.049286545930 | 0.049286362872 | 1.831e-07 |
@@ -2609,7 +2611,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 185 | 0.066160609015 | 0.066114739920 | 4.587e-05 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (1216)
+## Matched or passed by a later update of the record table (1215)
 
 Kept in `circles/best/`, not counted above.
 
@@ -3673,7 +3675,6 @@ Kept in `circles/best/`, not counted above.
 | 6-gon (`chx`) | 250 | 0.053572753054 | 0.053572762655 | -9.601e-09 |
 | 6-gon (`chx`) | 257 | 0.052724136347 | 0.052731163891 | -7.028e-06 |
 | 6-gon (`chx`) | 262 | 0.052364519787 | 0.052371082723 | -6.563e-06 |
-| 6-gon (`chx`) | 263 | 0.052313918216 | 0.052316608814 | -2.691e-06 |
 | 6-gon (`chx`) | 274 | 0.051034358399 | 0.051034358399 | -6.951e-14 |
 | 6-gon (`chx`) | 275 | 0.051027218519 | 0.051027218520 | -6.281e-13 |
 | 6-gon (`chx`) | 277 | 0.050788584658 | 0.050788865717 | -2.811e-07 |
