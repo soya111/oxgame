@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-19 08:43 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-19 11:43 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2594)
+## Better than the published record (2596)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -1420,6 +1420,7 @@ no floating point; see the README). Gains below
 | 1 x 0.1 rectangle (`crc_100`) | 167 | 0.012350151973 | 0.012344097422 | 6.055e-06 |
 | 1 x 0.1 rectangle (`crc_100`) | 169 | 0.012275741697 | 0.012272116542 | 3.625e-06 |
 | 1 x 0.1 rectangle (`crc_100`) | 174 | 0.012099344808 | 0.012098837299 | 5.075e-07 |
+| 1 x 0.1 rectangle (`crc_100`) | 177 | 0.012004480044 | 0.012002966070 | 1.514e-06 |
 | 1 x 0.1 rectangle (`crc_100`) | 179 | 0.011948914739 | 0.011945803735 | 3.111e-06 |
 | 1 x 0.1 rectangle (`crc_100`) | 183 | 0.011836985875 | 0.011835306977 | 1.679e-06 |
 | 1 x 0.1 rectangle (`crc_100`) | 185 | 0.011784110840 | 0.011783418201 | 6.926e-07 |
@@ -2555,6 +2556,7 @@ no floating point; see the README). Gains below
 | 5-gon (`cpt`) | 192 | 0.057464049491 | 0.057450943927 | 1.311e-05 |
 | 5-gon (`cpt`) | 195 | 0.056985129312 | 0.056983864053 | 1.265e-06 |
 | 5-gon (`cpt`) | 198 | 0.056548874561 | 0.056541008219 | 7.866e-06 |
+| 5-gon (`cpt`) | 199 | 0.056417979594 | 0.056410881366 | 7.098e-06 |
 | 5-gon (`cpt`) | 200 | 0.056271678889 | 0.056271570369 | 1.085e-07 |
 | 6-gon (`chx`) | 144 | 0.069981123540 | 0.069981022091 | 1.014e-07 |
 | 6-gon (`chx`) | 205 | 0.058879564742 | 0.058875193811 | 4.371e-06 |
@@ -2604,7 +2606,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 185 | 0.066160609015 | 0.066114739920 | 4.587e-05 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (1219)
+## Matched or passed by a later update of the record table (1218)
 
 Kept in `circles/best/`, not counted above.
 
@@ -3617,7 +3619,6 @@ Kept in `circles/best/`, not counted above.
 | 5-gon (`cpt`) | 194 | 0.057136626760 | 0.057145027739 | -8.401e-06 |
 | 5-gon (`cpt`) | 196 | 0.056830341353 | 0.056830946116 | -6.048e-07 |
 | 5-gon (`cpt`) | 197 | 0.056677892380 | 0.056678843320 | -9.509e-07 |
-| 5-gon (`cpt`) | 199 | 0.056410787267 | 0.056410881366 | -9.410e-08 |
 | 6-gon (`chx`) | 32 | 0.142908787193 | 0.142908787194 | -5.103e-13 |
 | 6-gon (`chx`) | 55 | 0.111119998905 | 0.111120139517 | -1.406e-07 |
 | 6-gon (`chx`) | 64 | 0.102997162728 | 0.102997653822 | -4.911e-07 |
