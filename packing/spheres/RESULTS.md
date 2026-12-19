@@ -1,6 +1,6 @@
 # Spheres in a ball or cube: results
 
-Updated 2026-12-19 14:44 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
+Updated 2026-12-19 17:44 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
 Every packing listed is proven valid by `tools/sphere_results.py` (exact rational arithmetic).
 Gains below 1e-07 are not counted. *polish*: local optimization of the published packing only;
 *search*: an arrangement found by the search.
@@ -30,7 +30,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 3151 | 0.058705751167 | 0.058662457790 | 4.329e-05 | search |
 | 4537 | 0.052299554428 | 0.052253150638 | 4.640e-05 | search |
 
-## scu (192)
+## scu (199)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
@@ -155,8 +155,10 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 601 | 0.063136080589 | 0.062799543350 | 3.365e-04 | search |
 | 602 | 0.062906716619 | 0.062855670603 | 5.105e-05 | search |
 | 603 | 0.062818870862 | 0.062818749738 | 1.211e-07 | polish |
+| 605 | 0.062702474336 | 0.062679055571 | 2.342e-05 | search |
 | 606 | 0.062699229411 | 0.062698471422 | 7.580e-07 | polish |
 | 607 | 0.062660038153 | 0.062574384130 | 8.565e-05 | search |
+| 608 | 0.062541766017 | 0.062530000509 | 1.177e-05 | search |
 | 609 | 0.062476343488 | 0.062446196809 | 3.015e-05 | search |
 | 612 | 0.062317540862 | 0.062245596732 | 7.194e-05 | search |
 | 613 | 0.062266724112 | 0.062266274645 | 4.495e-07 | polish |
@@ -170,6 +172,8 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 673 | 0.060580337198 | 0.060568382109 | 1.196e-05 | search |
 | 674 | 0.060529763987 | 0.060519058948 | 1.071e-05 | search |
 | 678 | 0.060432653110 | 0.060421331316 | 1.132e-05 | search |
+| 679 | 0.060436530135 | 0.060417417321 | 1.911e-05 | search |
+| 680 | 0.060393319778 | 0.060393170629 | 1.491e-07 | search |
 | 681 | 0.060392790213 | 0.060377304257 | 1.549e-05 | search |
 | 682 | 0.060375405776 | 0.060313168969 | 6.224e-05 | search |
 | 683 | 0.060319133045 | 0.060314960621 | 4.172e-06 | polish |
@@ -184,6 +188,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 737 | 0.058723385908 | 0.058714380102 | 9.006e-06 | search |
 | 739 | 0.058627017921 | 0.058607386676 | 1.963e-05 | search |
 | 743 | 0.058624798243 | 0.058603071716 | 2.173e-05 | search |
+| 744 | 0.058623908326 | 0.058591736353 | 3.217e-05 | search |
 | 745 | 0.058586917966 | 0.058586645541 | 2.724e-07 | search |
 | 788 | 0.057546034273 | 0.057517611218 | 2.842e-05 | search |
 | 791 | 0.057474712574 | 0.057452445105 | 2.227e-05 | search |
@@ -202,6 +207,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 866 | 0.056253100256 | 0.056168364524 | 8.474e-05 | search |
 | 871 | 0.056051168635 | 0.055949877331 | 1.013e-04 | search |
 | 872 | 0.055835945128 | 0.055800272810 | 3.567e-05 | search |
+| 874 | 0.055749223379 | 0.055734668527 | 1.455e-05 | search |
 | 875 | 0.055749191032 | 0.055746736483 | 2.455e-06 | search |
 | 876 | 0.055748827658 | 0.055746736483 | 2.091e-06 | search |
 | 877 | 0.055746162712 | 0.055688699744 | 5.746e-05 | search |
@@ -222,6 +228,7 @@ Gains below 1e-07 are not counted. *polish*: local optimization of the published
 | 951 | 0.054212942182 | 0.054210746942 | 2.195e-06 | search |
 | 955 | 0.054187914312 | 0.054185624424 | 2.290e-06 | search |
 | 956 | 0.054178579513 | 0.054173881016 | 4.698e-06 | search |
+| 958 | 0.054146920779 | 0.054146796298 | 1.245e-07 | search |
 | 959 | 0.054146695373 | 0.054146103237 | 5.921e-07 | search |
 | 964 | 0.054133590374 | 0.054130226857 | 3.364e-06 | search |
 | 975 | 0.054067097953 | 0.054058573263 | 8.525e-06 | search |
