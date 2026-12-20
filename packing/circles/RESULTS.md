@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-20 00:47 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-20 03:48 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2602)
+## Better than the published record (2603)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -1445,6 +1445,7 @@ no floating point; see the README). Gains below
 | right triangle (`crt`) | 208 | 0.025224001215 | 0.025222262677 | 1.739e-06 |
 | right triangle (`crt`) | 210 | 0.025122432512 | 0.025122258671 | 1.738e-07 |
 | right triangle (`crt`) | 216 | 0.024778877960 | 0.024777481225 | 1.397e-06 |
+| right triangle (`crt`) | 217 | 0.024719569014 | 0.024718542825 | 1.026e-06 |
 | right triangle (`crt`) | 220 | 0.024557496623 | 0.024553790242 | 3.706e-06 |
 | right triangle (`crt`) | 223 | 0.024394378935 | 0.024392928742 | 1.450e-06 |
 | right triangle (`crt`) | 225 | 0.024297180322 | 0.024293970807 | 3.210e-06 |
@@ -2612,7 +2613,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 185 | 0.066160609015 | 0.066114739920 | 4.587e-05 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (1214)
+## Matched or passed by a later update of the record table (1213)
 
 Kept in `circles/best/`, not counted above.
 
@@ -2687,7 +2688,6 @@ Kept in `circles/best/`, not counted above.
 | right triangle (`crt`) | 212 | 0.025005122825 | 0.025005124364 | -1.539e-09 |
 | right triangle (`crt`) | 213 | 0.024943547996 | 0.024944041410 | -4.934e-07 |
 | right triangle (`crt`) | 215 | 0.024832597983 | 0.024832635394 | -3.741e-08 |
-| right triangle (`crt`) | 217 | 0.024718183702 | 0.024718542825 | -3.591e-07 |
 | right triangle (`crt`) | 218 | 0.024661227970 | 0.024661437855 | -2.099e-07 |
 | right triangle (`crt`) | 219 | 0.024613066800 | 0.024613174140 | -1.073e-07 |
 | right triangle (`crt`) | 222 | 0.024456825108 | 0.024456940236 | -1.151e-07 |
