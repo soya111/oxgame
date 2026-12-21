@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-21 03:30 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-21 06:30 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2607)
+## Better than the published record (2609)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -753,6 +753,7 @@ no floating point; see the README). Gains below
 | 1 x 0.6 rectangle (`crc_600`) | 261 | 0.024976368134 | 0.024962730171 | 1.364e-05 |
 | 1 x 0.6 rectangle (`crc_600`) | 262 | 0.024963142948 | 0.024959387575 | 3.755e-06 |
 | 1 x 0.6 rectangle (`crc_600`) | 263 | 0.024957131246 | 0.024956897425 | 2.338e-07 |
+| 1 x 0.6 rectangle (`crc_600`) | 268 | 0.024695860314 | 0.024693893613 | 1.967e-06 |
 | 1 x 0.6 rectangle (`crc_600`) | 270 | 0.024663964957 | 0.024663645933 | 3.190e-07 |
 | 1 x 0.6 rectangle (`crc_600`) | 271 | 0.024630293725 | 0.024628150570 | 2.143e-06 |
 | 1 x 0.6 rectangle (`crc_600`) | 274 | 0.024534706566 | 0.024527073956 | 7.633e-06 |
@@ -2571,6 +2572,7 @@ no floating point; see the README). Gains below
 | 6-gon (`chx`) | 205 | 0.058879564742 | 0.058875193811 | 4.371e-06 |
 | 6-gon (`chx`) | 206 | 0.058833619744 | 0.058832667786 | 9.520e-07 |
 | 6-gon (`chx`) | 218 | 0.057070327923 | 0.057070036964 | 2.910e-07 |
+| 6-gon (`chx`) | 259 | 0.052635710951 | 0.052635461099 | 2.499e-07 |
 | 6-gon (`chx`) | 263 | 0.052321780986 | 0.052316608814 | 5.172e-06 |
 | 6-gon (`chx`) | 266 | 0.052216338145 | 0.052214807001 | 1.531e-06 |
 | 6-gon (`chx`) | 272 | 0.051272574544 | 0.051272372042 | 2.025e-07 |
