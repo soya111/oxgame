@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-22 00:32 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-22 03:33 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2610)
+## Better than the published record (2611)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -1998,6 +1998,7 @@ no floating point; see the README). Gains below
 | half disk (`csc`) | 204 | 0.045510218153 | 0.045507844992 | 2.373e-06 |
 | half disk (`csc`) | 205 | 0.045429165950 | 0.045415032203 | 1.413e-05 |
 | half disk (`csc`) | 208 | 0.045038822076 | 0.045036885120 | 1.937e-06 |
+| half disk (`csc`) | 210 | 0.044774814662 | 0.044765975643 | 8.839e-06 |
 | half disk (`csc`) | 211 | 0.044644543878 | 0.044634262277 | 1.028e-05 |
 | half disk (`csc`) | 213 | 0.044500965406 | 0.044491745944 | 9.219e-06 |
 | half disk (`csc`) | 215 | 0.044300334555 | 0.044299582984 | 7.516e-07 |
@@ -2620,7 +2621,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 185 | 0.066160609015 | 0.066114739920 | 4.587e-05 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (1210)
+## Matched or passed by a later update of the record table (1209)
 
 Kept in `circles/best/`, not counted above.
 
@@ -2800,7 +2801,6 @@ Kept in `circles/best/`, not counted above.
 | half disk (`csc`) | 206 | 0.045317853087 | 0.045317894068 | -4.098e-08 |
 | half disk (`csc`) | 207 | 0.045160064425 | 0.045164005454 | -3.941e-06 |
 | half disk (`csc`) | 209 | 0.044920287411 | 0.044923581592 | -3.294e-06 |
-| half disk (`csc`) | 210 | 0.044750350046 | 0.044765975643 | -1.563e-05 |
 | half disk (`csc`) | 212 | 0.044578211837 | 0.044591921870 | -1.371e-05 |
 | half disk (`csc`) | 214 | 0.044377260371 | 0.044377577473 | -3.171e-07 |
 | half disk (`csc`) | 216 | 0.044206811864 | 0.044207100798 | -2.889e-07 |
