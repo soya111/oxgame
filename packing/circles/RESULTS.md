@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-25 15:19 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-25 18:20 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2663)
+## Better than the published record (2664)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2667,13 +2667,14 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 96 | 0.090828882925 | 0.090816942618 | 1.194e-05 |
 | 16-gon (`cxd`) | 144 | 0.074635258454 | 0.074628574778 | 6.684e-06 |
 | 16-gon (`cxd`) | 159 | 0.071205611661 | 0.071204525528 | 1.086e-06 |
+| 16-gon (`cxd`) | 162 | 0.070462651585 | 0.070433599394 | 2.905e-05 |
 | 16-gon (`cxd`) | 179 | 0.067281459227 | 0.067278582384 | 2.877e-06 |
 | 16-gon (`cxd`) | 184 | 0.066344776108 | 0.066336220546 | 8.556e-06 |
 | 16-gon (`cxd`) | 185 | 0.066160609015 | 0.066114739920 | 4.587e-05 |
 | 16-gon (`cxd`) | 195 | 0.064590748063 | 0.064590591033 | 1.570e-07 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (1230)
+## Matched or passed by a later update of the record table (1229)
 
 Kept in `circles/best/`, not counted above.
 
@@ -3877,7 +3878,6 @@ Kept in `circles/best/`, not counted above.
 | 16-gon (`cxd`) | 158 | 0.071539948571 | 0.071540451964 | -5.034e-07 |
 | 16-gon (`cxd`) | 160 | 0.070977860817 | 0.070978099530 | -2.387e-07 |
 | 16-gon (`cxd`) | 161 | 0.070736351170 | 0.070749464785 | -1.311e-05 |
-| 16-gon (`cxd`) | 162 | 0.070433594146 | 0.070433599394 | -5.248e-09 |
 | 16-gon (`cxd`) | 163 | 0.070245734558 | 0.070245872247 | -1.377e-07 |
 | 16-gon (`cxd`) | 164 | 0.070116559384 | 0.070116632991 | -7.361e-08 |
 | 16-gon (`cxd`) | 165 | 0.069872847267 | 0.069880300845 | -7.454e-06 |
