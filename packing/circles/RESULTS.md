@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-25 18:20 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-25 21:20 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2664)
+## Better than the published record (2666)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2668,13 +2668,15 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 144 | 0.074635258454 | 0.074628574778 | 6.684e-06 |
 | 16-gon (`cxd`) | 159 | 0.071205611661 | 0.071204525528 | 1.086e-06 |
 | 16-gon (`cxd`) | 162 | 0.070462651585 | 0.070433599394 | 2.905e-05 |
+| 16-gon (`cxd`) | 165 | 0.069881948333 | 0.069880300845 | 1.647e-06 |
+| 16-gon (`cxd`) | 173 | 0.068360866387 | 0.068335904895 | 2.496e-05 |
 | 16-gon (`cxd`) | 179 | 0.067281459227 | 0.067278582384 | 2.877e-06 |
 | 16-gon (`cxd`) | 184 | 0.066344776108 | 0.066336220546 | 8.556e-06 |
 | 16-gon (`cxd`) | 185 | 0.066160609015 | 0.066114739920 | 4.587e-05 |
 | 16-gon (`cxd`) | 195 | 0.064590748063 | 0.064590591033 | 1.570e-07 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (1229)
+## Matched or passed by a later update of the record table (1227)
 
 Kept in `circles/best/`, not counted above.
 
@@ -3880,14 +3882,12 @@ Kept in `circles/best/`, not counted above.
 | 16-gon (`cxd`) | 161 | 0.070736351170 | 0.070749464785 | -1.311e-05 |
 | 16-gon (`cxd`) | 163 | 0.070245734558 | 0.070245872247 | -1.377e-07 |
 | 16-gon (`cxd`) | 164 | 0.070116559384 | 0.070116632991 | -7.361e-08 |
-| 16-gon (`cxd`) | 165 | 0.069872847267 | 0.069880300845 | -7.454e-06 |
 | 16-gon (`cxd`) | 166 | 0.069693819399 | 0.069715619933 | -2.180e-05 |
 | 16-gon (`cxd`) | 167 | 0.069505719135 | 0.069505944022 | -2.249e-07 |
 | 16-gon (`cxd`) | 169 | 0.069131292835 | 0.069131292836 | -1.152e-12 |
 | 16-gon (`cxd`) | 170 | 0.068930176049 | 0.068931618131 | -1.442e-06 |
 | 16-gon (`cxd`) | 171 | 0.068782604358 | 0.068782674974 | -7.062e-08 |
 | 16-gon (`cxd`) | 172 | 0.068563064340 | 0.068564402823 | -1.338e-06 |
-| 16-gon (`cxd`) | 173 | 0.068334796076 | 0.068335904895 | -1.109e-06 |
 | 16-gon (`cxd`) | 174 | 0.068150738804 | 0.068150830256 | -9.145e-08 |
 | 16-gon (`cxd`) | 176 | 0.067823194617 | 0.067823215307 | -2.069e-08 |
 | 16-gon (`cxd`) | 177 | 0.067631787514 | 0.067631827736 | -4.022e-08 |
