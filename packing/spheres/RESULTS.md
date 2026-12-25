@@ -1,6 +1,6 @@
 # Spheres in a ball or cube: results
 
-Updated 2026-12-24 21:18 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
+Updated 2026-12-25 00:19 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
 Every packing listed is proven valid by `tools/sphere_results.py` (exact rational arithmetic).
 Gains below 1e-07 are not counted. *polish*: local optimization of the published packing only;
 *search*: an arrangement found by the search.
@@ -291,11 +291,11 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 75 | 0.258093089169 | 0.258088554129 | 4.535e-06 | search |
 | 77 | 0.257465003389 | 0.257434674091 | 3.033e-05 | search |
 | 78 | 0.256963011772 | 0.256959286607 | 3.725e-06 | search |
-| 79 | 0.256565462727 | 0.256468334454 | 9.713e-05 | search |
+| 79 | 0.256565462727 | 0.256495563635 | 6.990e-05 | search |
 | 80 | 0.255467352002 | 0.255463297529 | 4.054e-06 | search |
 | 81 | 0.254078667529 | 0.254059670121 | 1.900e-05 | search |
 | 83 | 0.252009994934 | 0.252008379129 | 1.616e-06 | search |
-| 88 | 0.248571858029 | 0.248505618692 | 6.624e-05 | search |
+| 88 | 0.248571858029 | 0.248528634368 | 4.322e-05 | search |
 | 98 | 0.243573479782 | 0.243525270641 | 4.821e-05 | search |
 | 99 | 0.243292171144 | 0.243259925841 | 3.225e-05 | search |
 | 117 | 0.236149446562 | 0.236144463259 | 4.983e-06 | search |
@@ -338,17 +338,17 @@ Matched or passed by a later update of the record table (kept in `spheres/best/h
 | 107 | 0.239124238155 | 0.239124623698 | -3.855e-07 | search |
 | 111 | 0.237401915624 | 0.237894817233 | -4.929e-04 | search |
 | 112 | 0.237181679503 | 0.237187137975 | -5.458e-06 | search |
-| 113 | 0.236797109484 | 0.236862211395 | -6.510e-05 | search |
+| 113 | 0.236797109484 | 0.236908842187 | -1.117e-04 | search |
 | 115 | 0.236381636689 | 0.236462816764 | -8.118e-05 | search |
 | 118 | 0.236083973320 | 0.236094627228 | -1.065e-05 | search |
-| 135 | 0.226925487530 | 0.226954149857 | -2.866e-05 | search |
+| 135 | 0.226925487530 | 0.226955920225 | -3.043e-05 | search |
 | 136 | 0.226211821597 | 0.226242385035 | -3.056e-05 | search |
 | 139 | 0.224953500000 | 0.224956210688 | -2.711e-06 | search |
 | 154 | 0.220686981672 | 0.220708726052 | -2.174e-05 | search |
 | 156 | 0.220313891247 | 0.220313974399 | -8.315e-08 | polish |
 | 169 | 0.215799693271 | 0.215847397803 | -4.770e-05 | search |
 | 170 | 0.215650792468 | 0.215696969811 | -4.618e-05 | search |
-| 196 | 0.207999349206 | 0.208020995975 | -2.165e-05 | search |
+| 196 | 0.207999349206 | 0.208030285340 | -3.094e-05 | search |
 | 197 | 0.207940823872 | 0.207941857610 | -1.034e-06 | search |
 | 199 | 0.207333341015 | 0.207344572088 | -1.123e-05 | polish |
 | 205 | 0.206523501504 | 0.206534073119 | -1.057e-05 | search |
@@ -357,21 +357,21 @@ Matched or passed by a later update of the record table (kept in `spheres/best/h
 | 263 | 0.194376833734 | 0.194424122862 | -4.729e-05 | search |
 | 288 | 0.189760112635 | 0.189858692385 | -9.858e-05 | search |
 
-## hsp5 (3)
+## hsp5 (1)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
-| 49 | 0.322910960429 | 0.322910642558 | 3.179e-07 | search |
-| 59 | 0.313873300780 | 0.313866934342 | 6.366e-06 | search |
-| 63 | 0.309282252093 | 0.309271196425 | 1.106e-05 | search |
+| 63 | 0.309282252093 | 0.309274023226 | 8.229e-06 | search |
 
 Matched or passed by a later update of the record table (kept in `spheres/best/hsp5/`, not counted):
 
 | N | r (this search) | r (record) | difference | kind |
 |---|---|---|---|---|
 | 45 | 0.327087495087 | 0.327087495090 | -2.817e-12 | search |
+| 49 | 0.322910960429 | 0.322910960468 | -3.898e-11 | search |
 | 53 | 0.319257544577 | 0.319257544579 | -2.142e-12 | search |
 | 56 | 0.315627104278 | 0.315627129307 | -2.503e-08 | search |
+| 59 | 0.313873300780 | 0.313873300782 | -2.349e-12 | search |
 | 60 | 0.312463957636 | 0.312463957824 | -1.875e-10 | search |
 | 62 | 0.310013198023 | 0.310013198085 | -6.228e-11 | search |
 
