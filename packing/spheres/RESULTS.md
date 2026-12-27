@@ -1,6 +1,6 @@
 # Spheres in a ball or cube: results
 
-Updated 2026-12-27 18:41 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
+Updated 2026-12-27 21:41 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
 Every packing listed is proven valid by `tools/sphere_results.py` (exact rational arithmetic).
 Gains below 1e-07 are not counted. *polish*: local optimization of the published packing only;
 *search*: an arrangement found by the search.
@@ -36,7 +36,7 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 244 | 0.133989241215 | 0.134005510461 | -1.627e-05 | search |
 | 965 | 0.085961827090 | 0.085964331463 | -2.504e-06 | polish |
 
-## scu (156)
+## scu (159)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
@@ -164,6 +164,7 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 788 | 0.057546034273 | 0.057543496456 | 2.538e-06 | search |
 | 791 | 0.057474712574 | 0.057452512082 | 2.220e-05 | search |
 | 792 | 0.057451809219 | 0.057400459681 | 5.135e-05 | search |
+| 793 | 0.057415303225 | 0.057362826208 | 5.248e-05 | search |
 | 801 | 0.057074323241 | 0.057070748728 | 3.575e-06 | search |
 | 803 | 0.057055282081 | 0.057043171121 | 1.211e-05 | search |
 | 804 | 0.057039762485 | 0.057036883617 | 2.879e-06 | search |
@@ -174,6 +175,7 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 813 | 0.056960021460 | 0.056959450362 | 5.711e-07 | search |
 | 865 | 0.056401967782 | 0.056177349925 | 2.246e-04 | search |
 | 866 | 0.056253100256 | 0.056168364524 | 8.474e-05 | search |
+| 867 | 0.056211767712 | 0.056157465657 | 5.430e-05 | search |
 | 871 | 0.056051168635 | 0.055949877331 | 1.013e-04 | search |
 | 872 | 0.055835945128 | 0.055800272810 | 3.567e-05 | search |
 | 875 | 0.055749191032 | 0.055746736483 | 2.455e-06 | search |
@@ -190,6 +192,7 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 943 | 0.054404759205 | 0.054377124917 | 2.763e-05 | search |
 | 944 | 0.054339468367 | 0.054323274282 | 1.619e-05 | search |
 | 945 | 0.054314148981 | 0.054302629247 | 1.152e-05 | search |
+| 954 | 0.054188681062 | 0.054188568828 | 1.122e-07 | search |
 | 955 | 0.054187914312 | 0.054185624723 | 2.290e-06 | search |
 | 956 | 0.054178579513 | 0.054173881023 | 4.698e-06 | search |
 | 959 | 0.054146695373 | 0.054146381061 | 3.143e-07 | search |
@@ -281,7 +284,6 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 949 | 0.054250538605 | 0.054266468223 | -1.593e-05 | search |
 | 951 | 0.054212942182 | 0.054218641204 | -5.699e-06 | search |
 | 952 | 0.054123043237 | 0.054218000746 | -9.496e-05 | search |
-| 954 | 0.054094486226 | 0.054188568828 | -9.408e-05 | search |
 | 958 | 0.054146920779 | 0.054147069719 | -1.489e-07 | search |
 
 ## hsp4 (24)
