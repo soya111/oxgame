@@ -1,6 +1,6 @@
 # Spheres in a ball or cube: results
 
-Updated 2026-12-28 03:42 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
+Updated 2026-12-28 06:42 UTC. Records: Packomania's ssp, scu and hsp4-hsp6 tables (`circles/records/`, fetch dates in its README).
 Every packing listed is proven valid by `tools/sphere_results.py` (exact rational arithmetic).
 Gains below 1e-07 are not counted. *polish*: local optimization of the published packing only;
 *search*: an arrangement found by the search.
@@ -36,7 +36,7 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 244 | 0.133989241215 | 0.134005510461 | -1.627e-05 | search |
 | 965 | 0.085961827090 | 0.085964331463 | -2.504e-06 | polish |
 
-## scu (142)
+## scu (144)
 
 | N | r (this search) | r (record) | gain | kind |
 |---|---|---|---|---|
@@ -157,6 +157,7 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 803 | 0.057055282081 | 0.057043171121 | 1.211e-05 | search |
 | 804 | 0.057039762485 | 0.057036883617 | 2.879e-06 | search |
 | 805 | 0.057033602207 | 0.057032836941 | 7.653e-07 | polish |
+| 807 | 0.057013670629 | 0.057012290909 | 1.380e-06 | search |
 | 809 | 0.057007241783 | 0.056995277527 | 1.196e-05 | search |
 | 810 | 0.056998978858 | 0.056987612432 | 1.137e-05 | search |
 | 811 | 0.056995498903 | 0.056964491679 | 3.101e-05 | search |
@@ -175,6 +176,7 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 943 | 0.054404759205 | 0.054377124917 | 2.763e-05 | search |
 | 944 | 0.054339468367 | 0.054323274282 | 1.619e-05 | search |
 | 945 | 0.054314148981 | 0.054302629247 | 1.152e-05 | search |
+| 951 | 0.054229216256 | 0.054218641204 | 1.058e-05 | search |
 | 954 | 0.054188681062 | 0.054188568828 | 1.122e-07 | search |
 | 955 | 0.054187914312 | 0.054185624723 | 2.290e-06 | search |
 | 956 | 0.054178579513 | 0.054173881023 | 4.698e-06 | search |
@@ -283,7 +285,6 @@ Matched or passed by a later update of the record table (kept in `spheres/best/s
 | 941 | 0.054393736367 | 0.054456129994 | -6.239e-05 | polish |
 | 948 | 0.054252537003 | 0.054271838789 | -1.930e-05 | search |
 | 949 | 0.054250538605 | 0.054266468223 | -1.593e-05 | search |
-| 951 | 0.054212942182 | 0.054218641204 | -5.699e-06 | search |
 | 952 | 0.054123043237 | 0.054218000746 | -9.496e-05 | search |
 | 958 | 0.054146920779 | 0.054147069719 | -1.489e-07 | search |
 
