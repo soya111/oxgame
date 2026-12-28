@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-28 15:42 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-28 18:42 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2307)
+## Better than the published record (2308)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -1824,6 +1824,7 @@ no floating point; see the README). Gains below
 | circle (`cci`) | 2554 | 0.018567985000 | 0.018567110520 | 8.745e-07 |
 | circle (`cci`) | 3355 | 0.016217430792 | 0.016216811689 | 6.191e-07 |
 | circle (`cci`) | 3463 | 0.015982617019 | 0.015981763324 | 8.537e-07 |
+| circle (`cci`) | 3919 | 0.015030636393 | 0.015013608868 | 1.703e-05 |
 | circle (`cci`) | 4315 | 0.014323842442 | 0.014323541476 | 3.010e-07 |
 | square (`csq`) | 416 | 0.025723522357 | 0.025721556152 | 1.966e-06 |
 | square (`csq`) | 424 | 0.025396365719 | 0.025393192950 | 3.173e-06 |
