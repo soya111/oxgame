@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-29 21:19 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-30 00:19 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2285)
+## Better than the published record (2286)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -539,6 +539,7 @@ no floating point; see the README). Gains below
 | 1 x 0.7 rectangle (`crc_700`) | 366 | 0.022897026861 | 0.022896524635 | 5.022e-07 |
 | 1 x 0.7 rectangle (`crc_700`) | 367 | 0.022807239664 | 0.022780601122 | 2.664e-05 |
 | 1 x 0.7 rectangle (`crc_700`) | 368 | 0.022770286160 | 0.022738614897 | 3.167e-05 |
+| 1 x 0.7 rectangle (`crc_700`) | 369 | 0.022739444146 | 0.022736795760 | 2.648e-06 |
 | 1 x 0.7 rectangle (`crc_700`) | 370 | 0.022719765186 | 0.022698489079 | 2.128e-05 |
 | 1 x 0.7 rectangle (`crc_700`) | 371 | 0.022668236461 | 0.022664578349 | 3.658e-06 |
 | 1 x 0.7 rectangle (`crc_700`) | 372 | 0.022660361422 | 0.022659857569 | 5.039e-07 |
