@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-30 12:20 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-30 15:20 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2297)
+## Better than the published record (2300)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2256,12 +2256,14 @@ no floating point; see the README). Gains below
 | 8-gon (`coc`) | 211 | 0.059682907795 | 0.059677559860 | 5.348e-06 |
 | 8-gon (`coc`) | 213 | 0.059361207429 | 0.059316998203 | 4.421e-05 |
 | 8-gon (`coc`) | 214 | 0.059260077469 | 0.059209434445 | 5.064e-05 |
+| 8-gon (`coc`) | 215 | 0.059131445956 | 0.059109570839 | 2.188e-05 |
 | 8-gon (`coc`) | 217 | 0.058913266548 | 0.058908885688 | 4.381e-06 |
 | 8-gon (`coc`) | 218 | 0.058929866664 | 0.058836702004 | 9.316e-05 |
 | 8-gon (`coc`) | 220 | 0.058613719908 | 0.058613070142 | 6.498e-07 |
 | 8-gon (`coc`) | 221 | 0.058513252903 | 0.058480995944 | 3.226e-05 |
 | 8-gon (`coc`) | 222 | 0.058404826879 | 0.058378633214 | 2.619e-05 |
 | 8-gon (`coc`) | 223 | 0.058278458363 | 0.058274509119 | 3.949e-06 |
+| 8-gon (`coc`) | 225 | 0.058044491111 | 0.058043960327 | 5.308e-07 |
 | 8-gon (`coc`) | 226 | 0.057869069934 | 0.057847683880 | 2.139e-05 |
 | 8-gon (`coc`) | 227 | 0.057788877710 | 0.057692076177 | 9.680e-05 |
 | 8-gon (`coc`) | 228 | 0.057587732825 | 0.057451819418 | 1.359e-04 |
@@ -2271,6 +2273,7 @@ no floating point; see the README). Gains below
 | 8-gon (`coc`) | 232 | 0.056948615446 | 0.056912445087 | 3.617e-05 |
 | 8-gon (`coc`) | 233 | 0.056852463465 | 0.056810047747 | 4.242e-05 |
 | 8-gon (`coc`) | 234 | 0.056713225900 | 0.056710476363 | 2.750e-06 |
+| 8-gon (`coc`) | 235 | 0.056626245996 | 0.056626143368 | 1.026e-07 |
 | 8-gon (`coc`) | 238 | 0.056380177521 | 0.056344994417 | 3.518e-05 |
 | 8-gon (`coc`) | 239 | 0.056279854688 | 0.056235721482 | 4.413e-05 |
 | 9-gon (`cno`) | 31 | 0.151669735236 | 0.151664942387 | 4.793e-06 |
