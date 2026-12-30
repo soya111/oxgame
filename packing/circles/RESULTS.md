@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-30 09:19 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-30 12:20 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2291)
+## Better than the published record (2297)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -1499,6 +1499,7 @@ no floating point; see the README). Gains below
 | right triangle (`crt`) | 298 | 0.021211606241 | 0.021209329153 | 2.277e-06 |
 | quarter disk (`ccq`) | 82 | 0.049972708825 | 0.049949722641 | 2.299e-05 |
 | quarter disk (`ccq`) | 108 | 0.043652495313 | 0.043651450548 | 1.045e-06 |
+| quarter disk (`ccq`) | 119 | 0.041673851335 | 0.041670828833 | 3.023e-06 |
 | quarter disk (`ccq`) | 129 | 0.040098042894 | 0.040097000081 | 1.043e-06 |
 | quarter disk (`ccq`) | 137 | 0.038901172519 | 0.038900089225 | 1.083e-06 |
 | quarter disk (`ccq`) | 146 | 0.037740412247 | 0.037738946287 | 1.466e-06 |
@@ -1520,15 +1521,18 @@ no floating point; see the README). Gains below
 | half disk (`csc`) | 165 | 0.050411462458 | 0.050382568172 | 2.889e-05 |
 | half disk (`csc`) | 175 | 0.048940581004 | 0.048938088849 | 2.492e-06 |
 | half disk (`csc`) | 176 | 0.048788707128 | 0.048783715999 | 4.991e-06 |
+| half disk (`csc`) | 177 | 0.048606466704 | 0.048599028853 | 7.438e-06 |
 | half disk (`csc`) | 179 | 0.048369124202 | 0.048367678404 | 1.446e-06 |
 | half disk (`csc`) | 180 | 0.048248207763 | 0.048242568394 | 5.639e-06 |
 | half disk (`csc`) | 182 | 0.048055774698 | 0.048055587638 | 1.871e-07 |
 | half disk (`csc`) | 183 | 0.047910109874 | 0.047901592073 | 8.518e-06 |
+| half disk (`csc`) | 192 | 0.046855708800 | 0.046848595852 | 7.113e-06 |
 | half disk (`csc`) | 193 | 0.046730147238 | 0.046706998772 | 2.315e-05 |
 | half disk (`csc`) | 194 | 0.046606671676 | 0.046590993480 | 1.568e-05 |
 | half disk (`csc`) | 195 | 0.046476517269 | 0.046465086193 | 1.143e-05 |
 | half disk (`csc`) | 197 | 0.046242728790 | 0.046242546254 | 1.825e-07 |
 | half disk (`csc`) | 198 | 0.046116031925 | 0.046111764901 | 4.267e-06 |
+| half disk (`csc`) | 200 | 0.045933153034 | 0.045932141143 | 1.012e-06 |
 | circle (`cci`) | 405 | 0.045830451222 | 0.045822038934 | 8.412e-06 |
 | circle (`cci`) | 406 | 0.045800941393 | 0.045788248847 | 1.269e-05 |
 | circle (`cci`) | 407 | 0.045744081160 | 0.045742202311 | 1.879e-06 |
@@ -1789,6 +1793,7 @@ no floating point; see the README). Gains below
 | circle (`cci`) | 2034 | 0.020790440876 | 0.020790156250 | 2.846e-07 |
 | circle (`cci`) | 2043 | 0.020736908575 | 0.020736405546 | 5.030e-07 |
 | circle (`cci`) | 2058 | 0.020665482500 | 0.020664439184 | 1.043e-06 |
+| circle (`cci`) | 2101 | 0.020456319086 | 0.020452443772 | 3.875e-06 |
 | circle (`cci`) | 2153 | 0.020200993433 | 0.020195054741 | 5.939e-06 |
 | circle (`cci`) | 2192 | 0.020044642462 | 0.020042345396 | 2.297e-06 |
 | circle (`cci`) | 2216 | 0.019926236056 | 0.019920462976 | 5.773e-06 |
@@ -1800,6 +1805,7 @@ no floating point; see the README). Gains below
 | circle (`cci`) | 2397 | 0.019152632029 | 0.019149381840 | 3.250e-06 |
 | circle (`cci`) | 2413 | 0.019100286617 | 0.019090760379 | 9.526e-06 |
 | circle (`cci`) | 2433 | 0.019006981095 | 0.018998103696 | 8.877e-06 |
+| circle (`cci`) | 2441 | 0.018985593854 | 0.018972006696 | 1.359e-05 |
 | circle (`cci`) | 2449 | 0.018947465115 | 0.018944623586 | 2.842e-06 |
 | circle (`cci`) | 2460 | 0.018901010946 | 0.018897797563 | 3.213e-06 |
 | circle (`cci`) | 2554 | 0.018567985000 | 0.018567110520 | 8.745e-07 |
@@ -2301,7 +2307,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 195 | 0.064590748063 | 0.064590591033 | 1.570e-07 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (1719)
+## Matched or passed by a later update of the record table (1715)
 
 Kept in `circles/best/`, not counted above.
 
@@ -2436,7 +2442,6 @@ Kept in `circles/best/`, not counted above.
 | quarter disk (`ccq`) | 116 | 0.042210617481 | 0.042215336489 | -4.719e-06 |
 | quarter disk (`ccq`) | 117 | 0.042004621030 | 0.042004697561 | -7.653e-08 |
 | quarter disk (`ccq`) | 118 | 0.041830922434 | 0.041833591283 | -2.669e-06 |
-| quarter disk (`ccq`) | 119 | 0.041670828538 | 0.041670828833 | -2.950e-10 |
 | quarter disk (`ccq`) | 120 | 0.041528813647 | 0.041528814220 | -5.728e-10 |
 | quarter disk (`ccq`) | 121 | 0.041345142984 | 0.041345142987 | -3.173e-12 |
 | quarter disk (`ccq`) | 122 | 0.041139566945 | 0.041139659352 | -9.241e-08 |
@@ -2936,7 +2941,6 @@ Kept in `circles/best/`, not counted above.
 | half disk (`csc`) | 172 | 0.049474661953 | 0.049475217889 | -5.559e-07 |
 | half disk (`csc`) | 173 | 0.049317618517 | 0.049317800246 | -1.817e-07 |
 | half disk (`csc`) | 174 | 0.049121235142 | 0.049121528983 | -2.938e-07 |
-| half disk (`csc`) | 177 | 0.048595295578 | 0.048599028853 | -3.733e-06 |
 | half disk (`csc`) | 178 | 0.048482255270 | 0.048498654090 | -1.640e-05 |
 | half disk (`csc`) | 181 | 0.048155000994 | 0.048155285870 | -2.849e-07 |
 | half disk (`csc`) | 184 | 0.047821967536 | 0.047830047394 | -8.080e-06 |
@@ -2945,10 +2949,8 @@ Kept in `circles/best/`, not counted above.
 | half disk (`csc`) | 189 | 0.047251525497 | 0.047251525508 | -1.104e-11 |
 | half disk (`csc`) | 190 | 0.047147982573 | 0.047148208182 | -2.256e-07 |
 | half disk (`csc`) | 191 | 0.047013927873 | 0.047013966799 | -3.893e-08 |
-| half disk (`csc`) | 192 | 0.046842563134 | 0.046848595852 | -6.033e-06 |
 | half disk (`csc`) | 196 | 0.046361973997 | 0.046362600032 | -6.260e-07 |
 | half disk (`csc`) | 199 | 0.046025481722 | 0.046027249151 | -1.767e-06 |
-| half disk (`csc`) | 200 | 0.045930168962 | 0.045932141143 | -1.972e-06 |
 | half disk (`csc`) | 201 | 0.045818239362 | 0.045818686897 | -4.475e-07 |
 | half disk (`csc`) | 202 | 0.045722546591 | 0.045725445059 | -2.898e-06 |
 | half disk (`csc`) | 203 | 0.045614695720 | 0.045619874318 | -5.179e-06 |
