@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-30 06:19 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-30 09:19 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2287)
+## Better than the published record (2291)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -573,6 +573,7 @@ no floating point; see the README). Gains below
 | 1 x 0.7 rectangle (`crc_700`) | 404 | 0.021802717154 | 0.021793869613 | 8.848e-06 |
 | 1 x 0.7 rectangle (`crc_700`) | 405 | 0.021786173746 | 0.021769834235 | 1.634e-05 |
 | 1 x 0.7 rectangle (`crc_700`) | 406 | 0.021782136720 | 0.021754387226 | 2.775e-05 |
+| 1 x 0.7 rectangle (`crc_700`) | 407 | 0.021713998646 | 0.021713851778 | 1.469e-07 |
 | 1 x 0.7 rectangle (`crc_700`) | 408 | 0.021640051716 | 0.021639434170 | 6.175e-07 |
 | 1 x 0.7 rectangle (`crc_700`) | 409 | 0.021612886981 | 0.021612675228 | 2.118e-07 |
 | 1 x 0.7 rectangle (`crc_700`) | 410 | 0.021587149952 | 0.021579777953 | 7.372e-06 |
@@ -1726,6 +1727,7 @@ no floating point; see the README). Gains below
 | circle (`cci`) | 1435 | 0.024673636890 | 0.024672073859 | 1.563e-06 |
 | circle (`cci`) | 1438 | 0.024648726060 | 0.024646701348 | 2.025e-06 |
 | circle (`cci`) | 1439 | 0.024640450684 | 0.024638521837 | 1.929e-06 |
+| circle (`cci`) | 1440 | 0.024631466357 | 0.024629994131 | 1.472e-06 |
 | circle (`cci`) | 1450 | 0.024537942623 | 0.024537212371 | 7.303e-07 |
 | circle (`cci`) | 1456 | 0.024483555816 | 0.024481709636 | 1.846e-06 |
 | circle (`cci`) | 1459 | 0.024457412780 | 0.024451535100 | 5.878e-06 |
@@ -1745,6 +1747,7 @@ no floating point; see the README). Gains below
 | circle (`cci`) | 1544 | 0.023790397632 | 0.023790275472 | 1.222e-07 |
 | circle (`cci`) | 1558 | 0.023695448085 | 0.023693884645 | 1.563e-06 |
 | circle (`cci`) | 1559 | 0.023695348291 | 0.023682839543 | 1.251e-05 |
+| circle (`cci`) | 1560 | 0.023678289899 | 0.023676742010 | 1.548e-06 |
 | circle (`cci`) | 1568 | 0.023618815684 | 0.023617085427 | 1.730e-06 |
 | circle (`cci`) | 1571 | 0.023604340089 | 0.023599778170 | 4.562e-06 |
 | circle (`cci`) | 1574 | 0.023571066497 | 0.023563777402 | 7.289e-06 |
@@ -2102,6 +2105,7 @@ no floating point; see the README). Gains below
 | 6-gon (`chx`) | 263 | 0.052321780986 | 0.052318489044 | 3.292e-06 |
 | 6-gon (`chx`) | 296 | 0.049286545930 | 0.049286362881 | 1.830e-07 |
 | 6-gon (`chx`) | 297 | 0.049252902344 | 0.049251686216 | 1.216e-06 |
+| 6-gon (`chx`) | 305 | 0.048465135175 | 0.048464311681 | 8.235e-07 |
 | 7-gon (`chp`) | 40 | 0.131195176314 | 0.131172331145 | 2.285e-05 |
 | 7-gon (`chp`) | 44 | 0.125772088503 | 0.125733507990 | 3.858e-05 |
 | 7-gon (`chp`) | 45 | 0.124817291182 | 0.124809399321 | 7.892e-06 |
