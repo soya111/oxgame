@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-31 19:26 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-31 22:26 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2365)
+## Better than the published record (2368)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -1466,6 +1466,7 @@ no floating point; see the README). Gains below
 | right triangle (`crt`) | 228 | 0.024139557771 | 0.024138734818 | 8.230e-07 |
 | right triangle (`crt`) | 231 | 0.023986655551 | 0.023986378022 | 2.775e-07 |
 | right triangle (`crt`) | 237 | 0.023700409714 | 0.023695719851 | 4.690e-06 |
+| right triangle (`crt`) | 238 | 0.023648032021 | 0.023647478710 | 5.533e-07 |
 | right triangle (`crt`) | 239 | 0.023594656324 | 0.023592285452 | 2.371e-06 |
 | right triangle (`crt`) | 240 | 0.023541651186 | 0.023541273233 | 3.780e-07 |
 | right triangle (`crt`) | 241 | 0.023498146920 | 0.023491988935 | 6.158e-06 |
@@ -1489,6 +1490,7 @@ no floating point; see the README). Gains below
 | right triangle (`crt`) | 274 | 0.022089398819 | 0.022086905853 | 2.493e-06 |
 | right triangle (`crt`) | 279 | 0.021902771706 | 0.021893343086 | 9.429e-06 |
 | right triangle (`crt`) | 281 | 0.021830426624 | 0.021829182673 | 1.244e-06 |
+| right triangle (`crt`) | 282 | 0.021788182877 | 0.021787632195 | 5.507e-07 |
 | right triangle (`crt`) | 283 | 0.021746915126 | 0.021745827077 | 1.088e-06 |
 | right triangle (`crt`) | 284 | 0.021708878695 | 0.021701420206 | 7.458e-06 |
 | right triangle (`crt`) | 285 | 0.021670257753 | 0.021670096821 | 1.609e-07 |
@@ -1626,6 +1628,7 @@ no floating point; see the README). Gains below
 | circle (`cci`) | 725 | 0.034541831308 | 0.034541399449 | 4.319e-07 |
 | circle (`cci`) | 728 | 0.034475598178 | 0.034470991296 | 4.607e-06 |
 | circle (`cci`) | 729 | 0.034450930957 | 0.034449854774 | 1.076e-06 |
+| circle (`cci`) | 733 | 0.034357888147 | 0.034355544367 | 2.344e-06 |
 | circle (`cci`) | 739 | 0.034220801689 | 0.034219364118 | 1.438e-06 |
 | circle (`cci`) | 762 | 0.033673505944 | 0.033671434668 | 2.071e-06 |
 | circle (`cci`) | 773 | 0.033448726291 | 0.033445609603 | 3.117e-06 |
@@ -2375,7 +2378,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 195 | 0.064590748063 | 0.064590591033 | 1.570e-07 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (1712)
+## Matched or passed by a later update of the record table (1710)
 
 Kept in `circles/best/`, not counted above.
 
@@ -2459,7 +2462,6 @@ Kept in `circles/best/`, not counted above.
 | right triangle (`crt`) | 234 | 0.023845681165 | 0.023845755204 | -7.404e-08 |
 | right triangle (`crt`) | 235 | 0.023792126510 | 0.023792402817 | -2.763e-07 |
 | right triangle (`crt`) | 236 | 0.023744674281 | 0.023744680035 | -5.754e-09 |
-| right triangle (`crt`) | 238 | 0.023647202931 | 0.023647478710 | -2.758e-07 |
 | right triangle (`crt`) | 246 | 0.023263948399 | 0.023263959868 | -1.147e-08 |
 | right triangle (`crt`) | 247 | 0.023223708481 | 0.023226698513 | -2.990e-06 |
 | right triangle (`crt`) | 252 | 0.022990803499 | 0.022995684317 | -4.881e-06 |
@@ -2479,7 +2481,6 @@ Kept in `circles/best/`, not counted above.
 | right triangle (`crt`) | 277 | 0.021975668492 | 0.021975651001 | 1.749e-08 |
 | right triangle (`crt`) | 278 | 0.021925293522 | 0.021927932318 | -2.639e-06 |
 | right triangle (`crt`) | 280 | 0.021859958778 | 0.021862471182 | -2.512e-06 |
-| right triangle (`crt`) | 282 | 0.021787537878 | 0.021787632195 | -9.432e-08 |
 | right triangle (`crt`) | 286 | 0.021632880029 | 0.021632882213 | -2.184e-09 |
 | right triangle (`crt`) | 287 | 0.021595448790 | 0.021604859877 | -9.411e-06 |
 | right triangle (`crt`) | 288 | 0.021558670750 | 0.021558922109 | -2.514e-07 |
