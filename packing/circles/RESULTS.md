@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-31 12:21 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-31 15:21 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2360)
+## Better than the published record (2363)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -2125,6 +2125,7 @@ no floating point; see the README). Gains below
 | 6-gon (`chx`) | 513 | 0.037501064982 | 0.037500204502 | 8.605e-07 |
 | 6-gon (`chx`) | 514 | 0.037544737797 | 0.037504031241 | 4.071e-05 |
 | 6-gon (`chx`) | 515 | 0.037500256681 | 0.037500153096 | 1.036e-07 |
+| 6-gon (`chx`) | 517 | 0.037500152208 | 0.037260574240 | 2.396e-04 |
 | 6-gon (`chx`) | 521 | 0.037205561369 | 0.037151748198 | 5.381e-05 |
 | 6-gon (`chx`) | 522 | 0.037214988484 | 0.037175866103 | 3.912e-05 |
 | 6-gon (`chx`) | 523 | 0.037154269727 | 0.037092529452 | 6.174e-05 |
@@ -2159,6 +2160,7 @@ no floating point; see the README). Gains below
 | 6-gon (`chx`) | 576 | 0.035425404848 | 0.035359491398 | 6.591e-05 |
 | 6-gon (`chx`) | 577 | 0.035361827798 | 0.035334831903 | 2.700e-05 |
 | 6-gon (`chx`) | 578 | 0.035361836682 | 0.035324006934 | 3.783e-05 |
+| 6-gon (`chx`) | 579 | 0.035361838431 | 0.035361382922 | 4.555e-07 |
 | 6-gon (`chx`) | 580 | 0.035356312171 | 0.035194388267 | 1.619e-04 |
 | 6-gon (`chx`) | 581 | 0.035353201703 | 0.035324076510 | 2.913e-05 |
 | 6-gon (`chx`) | 582 | 0.035323954658 | 0.035084294755 | 2.397e-04 |
@@ -2169,6 +2171,7 @@ no floating point; see the README). Gains below
 | 6-gon (`chx`) | 590 | 0.035026086204 | 0.034955770203 | 7.032e-05 |
 | 6-gon (`chx`) | 591 | 0.034922851653 | 0.034730101521 | 1.928e-04 |
 | 6-gon (`chx`) | 593 | 0.034891580974 | 0.034885232890 | 6.348e-06 |
+| 6-gon (`chx`) | 594 | 0.034906768575 | 0.034902430011 | 4.339e-06 |
 | 6-gon (`chx`) | 595 | 0.034894184742 | 0.034883887346 | 1.030e-05 |
 | 6-gon (`chx`) | 596 | 0.034894104103 | 0.034883903323 | 1.020e-05 |
 | 6-gon (`chx`) | 600 | 0.034883852640 | 0.034615994014 | 2.679e-04 |
