@@ -1,11 +1,11 @@
 # Circles in regular polygons and other containers: results
 
-Updated 2026-12-31 16:26 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
+Updated 2026-12-31 19:26 UTC. Records are the Packomania tables in `records/` (see records/README.md for dates).
 Every packing listed here is proven valid by `tools/exact_verify.py` (exact rational arithmetic,
 no floating point; see the README). Gains below
 1e-07 (what re-polishing a published packing can give) are not counted.
 
-## Better than the published record (2363)
+## Better than the published record (2365)
 
 | container | N | r (this search) | r (record) | gain |
 |---|---|---|---|---|
@@ -714,6 +714,7 @@ no floating point; see the README). Gains below
 | 1 x 0.6 rectangle (`crc_600`) | 203 | 0.028520926222 | 0.028520073424 | 8.528e-07 |
 | 1 x 0.6 rectangle (`crc_600`) | 205 | 0.028244313885 | 0.028184286776 | 6.003e-05 |
 | 1 x 0.6 rectangle (`crc_600`) | 206 | 0.028144130505 | 0.028121608654 | 2.252e-05 |
+| 1 x 0.6 rectangle (`crc_600`) | 207 | 0.028054091335 | 0.028053964476 | 1.269e-07 |
 | 1 x 0.6 rectangle (`crc_600`) | 208 | 0.027942386050 | 0.027936329576 | 6.056e-06 |
 | 1 x 0.6 rectangle (`crc_600`) | 209 | 0.027907533959 | 0.027899426266 | 8.108e-06 |
 | 1 x 0.6 rectangle (`crc_600`) | 210 | 0.027872863573 | 0.027868986138 | 3.877e-06 |
@@ -1668,6 +1669,7 @@ no floating point; see the README). Gains below
 | circle (`cci`) | 1026 | 0.029132884077 | 0.029132729780 | 1.543e-07 |
 | circle (`cci`) | 1028 | 0.029090414545 | 0.029089140473 | 1.274e-06 |
 | circle (`cci`) | 1029 | 0.029076812539 | 0.029062012908 | 1.480e-05 |
+| circle (`cci`) | 1030 | 0.029060906949 | 0.029047690391 | 1.322e-05 |
 | circle (`cci`) | 1036 | 0.028962937573 | 0.028957863044 | 5.075e-06 |
 | circle (`cci`) | 1037 | 0.028955408388 | 0.028950818563 | 4.590e-06 |
 | circle (`cci`) | 1040 | 0.028919670559 | 0.028907791324 | 1.188e-05 |
@@ -2373,7 +2375,7 @@ no floating point; see the README). Gains below
 | 16-gon (`cxd`) | 195 | 0.064590748063 | 0.064590591033 | 1.570e-07 |
 | 17-gon (`ced`) | 48 | 0.126891578911 | 0.126879617374 | 1.196e-05 |
 
-## Matched or passed by a later update of the record table (1713)
+## Matched or passed by a later update of the record table (1712)
 
 Kept in `circles/best/`, not counted above.
 
@@ -3234,7 +3236,6 @@ Kept in `circles/best/`, not counted above.
 | circle (`cci`) | 1022 | 0.029180784901 | 0.029181193934 | -4.090e-07 |
 | circle (`cci`) | 1023 | 0.029170596794 | 0.029170572510 | 2.428e-08 |
 | circle (`cci`) | 1025 | 0.029144327747 | 0.029146051550 | -1.724e-06 |
-| circle (`cci`) | 1030 | 0.029037797644 | 0.029047690391 | -9.893e-06 |
 | circle (`cci`) | 1031 | 0.029022874074 | 0.029035737671 | -1.286e-05 |
 | circle (`cci`) | 1032 | 0.029009170518 | 0.029021471184 | -1.230e-05 |
 | circle (`cci`) | 1033 | 0.028994139509 | 0.029021180599 | -2.704e-05 |
